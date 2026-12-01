@@ -1,0 +1,1001 @@
+ID_Transaksi,Tanggal,Wilayah_Pemasaran,Nama_Klien_Korporat,Segmen_Proyek,Jenis_Produk,Kemasan,Target_Volume_Ton,Realisasi_Volume_Ton,Harga_Per_Ton_Rp,Status_Pengiriman
+1,1/19/2026,Kepulauan Riau,PT Adhi Karya,Kawasan Industri,OPC Type I,Curah (Bulk),5585,5294,1188975,Tepat Waktu
+2,1/31/2026,Sumatera Barat,PT Nindya Karya,Ready-Mix / Precast,PCC,Zak 50 Kg,3389,3442,1150983,Tepat Waktu
+3,8/2/2026,Sumatera Selatan,PT Pembangunan Perumahan,Gedung Komersial,OPC Type II,Big Bag 1 Ton,4757,4304,1177497,Terlambat
+4,7/8/2026,Kepulauan Riau,PT Wijaya Karya,Bendungan & Irigasi,OPC Type II,Zak 50 Kg,2875,2900,1256685,Tepat Waktu
+5,9/9/2026,Riau,PT Brantas Abipraya,Ready-Mix / Precast,PCC,Curah (Bulk),4261,3820,1245161,Terlambat
+6,11/30/2026,Riau,PT Wijaya Karya,Infrastruktur Jalan,OPC Type II,Zak 50 Kg,5213,4784,1137349,Tepat Waktu
+7,8/18/2026,Bengkulu,PT Adhi Karya,Gedung Komersial,PCC,Zak 50 Kg,2729,2836,1298909,Terlambat
+8,2/9/2026,Sumatera Barat,PT Hutama Karya,Gedung Komersial,OPC Type I,Curah (Bulk),4105,3834,1131547,Tepat Waktu
+9,11/1/2026,Sumatera Utara,PT Nindya Karya,Kawasan Industri,OPC Type II,Zak 50 Kg,3453,3142,1223098,Tepat Waktu
+10,8/12/2026,Sumatera Utara,PT Adhi Karya,Ready-Mix / Precast,OPC Type II,Curah (Bulk),2231,2078,1293439,Tepat Waktu
+11,9/10/2026,Sumatera Utara,PT Brantas Abipraya,Kawasan Industri,OPC Type V,Zak 50 Kg,4159,4142,1226349,Tepat Waktu
+12,6/5/2026,Sumatera Selatan,PT Wijaya Karya,Bendungan & Irigasi,PCC,Big Bag 1 Ton,2668,2639,1190225,Terlambat
+13,6/2/2026,Kepulauan Riau,PT Pembangunan Perumahan,Ready-Mix / Precast,OPC Type I,Big Bag 1 Ton,5603,5712,1220179,Tepat Waktu
+14,9/30/2026,Sumatera Utara,PT Waskita Karya,Pelabuhan & Dermaga,OPC Type V,Big Bag 1 Ton,4489,4469,1202930,Tepat Waktu
+15,10/26/2026,Sumatera Utara,PT Wijaya Karya,Gedung Komersial,PCC,Curah (Bulk),3504,3085,1178736,Tepat Waktu
+16,1/22/2026,Kepulauan Riau,PT Adhi Karya,Infrastruktur Jembatan,OPC Type V,Big Bag 1 Ton,3449,3206,1130165,Terlambat
+17,5/21/2026,Bengkulu,PT Pembangunan Perumahan,Kawasan Industri,OPC Type V,Curah (Bulk),5097,4546,1223564,Terlambat
+18,7/21/2026,Bengkulu,PT Brantas Abipraya,Kawasan Industri,PCC,Zak 50 Kg,1233,1231,1254751,Tepat Waktu
+19,2/9/2026,Sumatera Barat,PT Nindya Karya,Gedung Komersial,OPC Type II,Curah (Bulk),2001,1993,1189753,Tepat Waktu
+20,6/23/2026,Sumatera Utara,PT Nindya Karya,Gedung Komersial,OPC Type II,Curah (Bulk),3572,3251,1233187,Tepat Waktu
+21,12/15/2025,Jambi,PT Wijaya Karya,Pelabuhan & Dermaga,PCC,Zak 50 Kg,4653,4477,1133354,Tepat Waktu
+22,11/29/2026,Sumatera Barat,PT Hutama Karya,Ready-Mix / Precast,OPC Type V,Big Bag 1 Ton,3291,3207,1242303,Tepat Waktu
+23,8/22/2026,Sumatera Utara,PT Wijaya Karya,Gedung Komersial,OPC Type II,Big Bag 1 Ton,2475,2610,1289514,Tepat Waktu
+24,10/24/2026,Sumatera Barat,PT Jaya Konstruksi,Pelabuhan & Dermaga,OPC Type II,Zak 50 Kg,3017,2966,1185438,Tepat Waktu
+25,11/8/2026,Sumatera Selatan,PT Adhi Karya,Pelabuhan & Dermaga,PCC,Curah (Bulk),4216,3747,1258551,Tepat Waktu
+26,10/17/2026,Jambi,PT Hutama Karya,Kawasan Industri,OPC Type II,Curah (Bulk),4915,5204,1204126,Tepat Waktu
+27,10/12/2026,Sumatera Utara,PT Wijaya Karya,Infrastruktur Jalan,OPC Type I,Zak 50 Kg,4489,4136,1153351,Tepat Waktu
+28,1/1/2026,Bengkulu,PT Nindya Karya,Bendungan & Irigasi,PCC,Big Bag 1 Ton,2209,2329,1253326,Tepat Waktu
+29,11/19/2026,Kepulauan Riau,PT Brantas Abipraya,Gedung Komersial,OPC Type I,Curah (Bulk),2923,2887,1293200,Tepat Waktu
+30,11/20/2026,Riau,PT Waskita Karya,Bendungan & Irigasi,OPC Type V,Zak 50 Kg,1649,1737,1165561,Tepat Waktu
+31,11/5/2026,Bengkulu,PT Brantas Abipraya,Kawasan Industri,OPC Type II,Curah (Bulk),4513,4955,1232479,Tepat Waktu
+32,3/8/2026,Sumatera Selatan,PT Wijaya Karya,Kawasan Industri,OPC Type V,Curah (Bulk),3504,3106,1293936,Tepat Waktu
+33,5/19/2026,Kepulauan Riau,PT Hutama Karya,Bendungan & Irigasi,OPC Type II,Curah (Bulk),1293,1196,1274271,Tepat Waktu
+34,9/17/2026,Sumatera Utara,PT Brantas Abipraya,Gedung Komersial,OPC Type I,Big Bag 1 Ton,5048,5346,1189098,Tepat Waktu
+35,7/7/2026,Bengkulu,PT Pembangunan Perumahan,Infrastruktur Jalan,PCC,Curah (Bulk),1078,1036,1204238,Tepat Waktu
+36,1/17/2026,Sumatera Utara,PT Brantas Abipraya,Pelabuhan & Dermaga,OPC Type II,Zak 50 Kg,3339,3553,1186493,Terlambat
+37,6/13/2026,Riau,PT Pembangunan Perumahan,Gedung Komersial,OPC Type V,Curah (Bulk),3847,3949,1235144,Tepat Waktu
+38,11/7/2026,Sumatera Barat,PT Hutama Karya,Pelabuhan & Dermaga,OPC Type V,Big Bag 1 Ton,4066,4335,1196961,Tepat Waktu
+39,10/7/2026,Sumatera Barat,PT Nindya Karya,Bendungan & Irigasi,OPC Type V,Zak 50 Kg,4628,4857,1198039,Tepat Waktu
+40,4/20/2026,Sumatera Barat,PT Waskita Karya,Kawasan Industri,PCC,Zak 50 Kg,4378,4349,1259700,Tepat Waktu
+41,11/14/2026,Sumatera Barat,PT Waskita Karya,Infrastruktur Jalan,PCC,Big Bag 1 Ton,5248,5329,1200281,Tepat Waktu
+42,11/28/2026,Bengkulu,PT Wijaya Karya,Kawasan Industri,OPC Type I,Zak 50 Kg,4080,4444,1240197,Terlambat
+43,7/27/2026,Sumatera Barat,PT Brantas Abipraya,Gedung Komersial,OPC Type II,Curah (Bulk),2917,2610,1151955,Tepat Waktu
+44,10/23/2026,Sumatera Utara,PT Brantas Abipraya,Kawasan Industri,OPC Type II,Big Bag 1 Ton,5612,5413,1294869,Tepat Waktu
+45,1/3/2026,Riau,PT Hutama Karya,Ready-Mix / Precast,OPC Type V,Zak 50 Kg,1341,1275,1171941,Tepat Waktu
+46,5/24/2026,Bengkulu,PT Waskita Karya,Gedung Komersial,OPC Type II,Zak 50 Kg,1994,2018,1197547,Tepat Waktu
+47,6/24/2026,Jambi,PT Waskita Karya,Bendungan & Irigasi,OPC Type II,Big Bag 1 Ton,4997,4669,1285472,Tepat Waktu
+48,6/25/2026,Sumatera Barat,PT Adhi Karya,Gedung Komersial,OPC Type V,Big Bag 1 Ton,5190,4970,1147409,Tepat Waktu
+49,8/20/2026,Sumatera Utara,PT Nindya Karya,Kawasan Industri,OPC Type II,Zak 50 Kg,3216,3174,1197251,Tepat Waktu
+50,1/16/2026,Jambi,PT Brantas Abipraya,Gedung Komersial,OPC Type I,Big Bag 1 Ton,2069,1868,1196272,Tepat Waktu
+51,4/17/2026,Sumatera Utara,PT Pembangunan Perumahan,Pelabuhan & Dermaga,OPC Type V,Zak 50 Kg,1684,1481,1212696,Tepat Waktu
+52,10/18/2026,Sumatera Barat,PT Jaya Konstruksi,Kawasan Industri,PCC,Zak 50 Kg,4620,4226,1259098,Terlambat
+53,5/25/2026,Riau,PT Brantas Abipraya,Gedung Komersial,OPC Type II,Curah (Bulk),3988,3418,1138910,Tepat Waktu
+54,2/5/2026,Sumatera Barat,PT Wijaya Karya,Kawasan Industri,PCC,Curah (Bulk),1175,1060,1270993,Tepat Waktu
+55,6/24/2026,Riau,PT Adhi Karya,Bendungan & Irigasi,OPC Type II,Big Bag 1 Ton,3776,4017,1160849,Terlambat
+56,1/1/2026,Sumatera Utara,PT Waskita Karya,Infrastruktur Jalan,OPC Type I,Zak 50 Kg,3046,3195,1191404,Tepat Waktu
+57,2/14/2026,Sumatera Barat,PT Brantas Abipraya,Bendungan & Irigasi,OPC Type V,Zak 50 Kg,4843,4691,1246169,Tepat Waktu
+58,3/21/2026,Sumatera Barat,PT Brantas Abipraya,Kawasan Industri,OPC Type V,Zak 50 Kg,5861,5601,1182151,Tepat Waktu
+59,5/28/2026,Kepulauan Riau,PT Nindya Karya,Infrastruktur Jembatan,OPC Type II,Curah (Bulk),5829,5686,1189481,Terlambat
+60,10/20/2026,Kepulauan Riau,PT Jaya Konstruksi,Pelabuhan & Dermaga,OPC Type V,Big Bag 1 Ton,2544,2378,1182425,Tepat Waktu
+61,4/30/2026,Sumatera Utara,PT Nindya Karya,Kawasan Industri,OPC Type I,Zak 50 Kg,3866,4116,1292959,Tepat Waktu
+62,8/31/2026,Sumatera Utara,PT Adhi Karya,Infrastruktur Jalan,OPC Type V,Zak 50 Kg,2816,2748,1244243,Tepat Waktu
+63,2/18/2026,Kepulauan Riau,PT Adhi Karya,Infrastruktur Jembatan,OPC Type V,Zak 50 Kg,4502,4229,1195819,Tepat Waktu
+64,7/2/2026,Sumatera Barat,PT Jaya Konstruksi,Kawasan Industri,OPC Type V,Big Bag 1 Ton,5466,5920,1191624,Tepat Waktu
+65,8/11/2026,Jambi,PT Brantas Abipraya,Gedung Komersial,OPC Type I,Zak 50 Kg,2388,2113,1157309,Terlambat
+66,1/31/2026,Jambi,PT Jaya Konstruksi,Bendungan & Irigasi,PCC,Curah (Bulk),2172,2288,1212842,Tepat Waktu
+67,11/13/2026,Sumatera Utara,PT Pembangunan Perumahan,Ready-Mix / Precast,OPC Type I,Zak 50 Kg,5402,4611,1233157,Terlambat
+68,1/22/2026,Jambi,PT Brantas Abipraya,Ready-Mix / Precast,OPC Type II,Zak 50 Kg,3844,3291,1184232,Tepat Waktu
+69,3/5/2026,Sumatera Selatan,PT Jaya Konstruksi,Bendungan & Irigasi,OPC Type I,Zak 50 Kg,1522,1603,1234417,Tepat Waktu
+70,11/14/2026,Sumatera Selatan,PT Brantas Abipraya,Infrastruktur Jembatan,OPC Type II,Curah (Bulk),5850,5776,1137437,Tepat Waktu
+71,2/13/2026,Bengkulu,PT Wijaya Karya,Ready-Mix / Precast,PCC,Zak 50 Kg,2897,2544,1292158,Tepat Waktu
+72,12/4/2025,Sumatera Utara,PT Brantas Abipraya,Kawasan Industri,PCC,Curah (Bulk),4894,4773,1154823,Terlambat
+73,7/15/2026,Sumatera Utara,PT Wijaya Karya,Pelabuhan & Dermaga,PCC,Zak 50 Kg,4152,4359,1150826,Tepat Waktu
+74,10/11/2026,Jambi,PT Waskita Karya,Ready-Mix / Precast,OPC Type II,Big Bag 1 Ton,1320,1162,1189374,Terlambat
+75,7/30/2026,Jambi,PT Pembangunan Perumahan,Infrastruktur Jalan,OPC Type V,Curah (Bulk),2564,2189,1145968,Tepat Waktu
+76,8/21/2026,Sumatera Utara,PT Pembangunan Perumahan,Ready-Mix / Precast,OPC Type V,Big Bag 1 Ton,1635,1670,1181885,Tepat Waktu
+77,5/14/2026,Riau,PT Pembangunan Perumahan,Pelabuhan & Dermaga,OPC Type II,Curah (Bulk),5290,4532,1185918,Tepat Waktu
+78,8/31/2026,Bengkulu,PT Wijaya Karya,Pelabuhan & Dermaga,OPC Type II,Big Bag 1 Ton,4306,4379,1256408,Tepat Waktu
+79,11/8/2026,Riau,PT Jaya Konstruksi,Pelabuhan & Dermaga,OPC Type I,Zak 50 Kg,1701,1762,1281272,Tepat Waktu
+80,2/14/2026,Jambi,PT Waskita Karya,Ready-Mix / Precast,OPC Type I,Zak 50 Kg,4399,4357,1236158,Tepat Waktu
+81,6/8/2026,Sumatera Selatan,PT Brantas Abipraya,Infrastruktur Jembatan,OPC Type II,Zak 50 Kg,1266,1213,1139976,Terlambat
+82,5/11/2026,Riau,PT Pembangunan Perumahan,Infrastruktur Jalan,OPC Type II,Big Bag 1 Ton,5908,6168,1191283,Terlambat
+83,12/10/2025,Sumatera Selatan,PT Wijaya Karya,Infrastruktur Jalan,PCC,Big Bag 1 Ton,1363,1257,1216835,Tepat Waktu
+84,10/4/2026,Riau,PT Jaya Konstruksi,Infrastruktur Jembatan,OPC Type V,Zak 50 Kg,3201,2758,1290943,Tepat Waktu
+85,12/20/2025,Sumatera Barat,PT Pembangunan Perumahan,Gedung Komersial,OPC Type V,Big Bag 1 Ton,1940,1701,1182499,Tepat Waktu
+86,10/25/2026,Kepulauan Riau,PT Waskita Karya,Kawasan Industri,PCC,Big Bag 1 Ton,1418,1384,1221427,Terlambat
+87,11/24/2026,Jambi,PT Brantas Abipraya,Bendungan & Irigasi,OPC Type I,Curah (Bulk),2996,3277,1174974,Tepat Waktu
+88,7/9/2026,Kepulauan Riau,PT Hutama Karya,Gedung Komersial,OPC Type II,Big Bag 1 Ton,1300,1398,1292558,Tepat Waktu
+89,3/20/2026,Bengkulu,PT Brantas Abipraya,Ready-Mix / Precast,OPC Type I,Big Bag 1 Ton,1485,1343,1249055,Tepat Waktu
+90,6/19/2026,Kepulauan Riau,PT Pembangunan Perumahan,Ready-Mix / Precast,OPC Type I,Big Bag 1 Ton,3505,3637,1146358,Tepat Waktu
+91,4/18/2026,Sumatera Selatan,PT Hutama Karya,Kawasan Industri,OPC Type V,Zak 50 Kg,5392,4728,1150725,Tepat Waktu
+92,1/19/2026,Bengkulu,PT Nindya Karya,Gedung Komersial,OPC Type II,Zak 50 Kg,2949,2862,1254930,Terlambat
+93,11/10/2026,Bengkulu,PT Nindya Karya,Gedung Komersial,PCC,Zak 50 Kg,5701,5502,1280917,Tepat Waktu
+94,10/6/2026,Sumatera Barat,PT Waskita Karya,Pelabuhan & Dermaga,OPC Type II,Big Bag 1 Ton,2507,2442,1180430,Tepat Waktu
+95,5/22/2026,Riau,PT Nindya Karya,Kawasan Industri,OPC Type V,Curah (Bulk),1730,1703,1197888,Tepat Waktu
+96,9/13/2026,Kepulauan Riau,PT Brantas Abipraya,Infrastruktur Jembatan,OPC Type V,Curah (Bulk),3957,3905,1234185,Tepat Waktu
+97,4/9/2026,Jambi,PT Hutama Karya,Infrastruktur Jalan,PCC,Big Bag 1 Ton,2140,2108,1166837,Tepat Waktu
+98,11/19/2026,Bengkulu,PT Wijaya Karya,Gedung Komersial,OPC Type I,Zak 50 Kg,1573,1459,1257625,Tepat Waktu
+99,11/16/2026,Sumatera Selatan,PT Waskita Karya,Infrastruktur Jembatan,PCC,Big Bag 1 Ton,2629,2865,1175194,Terlambat
+100,9/1/2026,Riau,PT Nindya Karya,Bendungan & Irigasi,OPC Type I,Zak 50 Kg,3476,3391,1162975,Tepat Waktu
+101,6/22/2026,Jambi,PT Nindya Karya,Ready-Mix / Precast,OPC Type I,Big Bag 1 Ton,2583,2777,1228246,Terlambat
+102,3/2/2026,Sumatera Barat,PT Pembangunan Perumahan,Kawasan Industri,OPC Type V,Zak 50 Kg,3593,3477,1219284,Tepat Waktu
+103,8/4/2026,Kepulauan Riau,PT Brantas Abipraya,Kawasan Industri,OPC Type II,Big Bag 1 Ton,4835,4355,1218002,Tepat Waktu
+104,2/22/2026,Sumatera Utara,PT Wijaya Karya,Kawasan Industri,OPC Type I,Big Bag 1 Ton,1887,1964,1202511,Tepat Waktu
+105,10/14/2026,Riau,PT Brantas Abipraya,Gedung Komersial,OPC Type II,Curah (Bulk),3190,3454,1146810,Tepat Waktu
+106,4/25/2026,Sumatera Barat,PT Nindya Karya,Pelabuhan & Dermaga,OPC Type I,Curah (Bulk),4227,3982,1254720,Tepat Waktu
+107,2/23/2026,Jambi,PT Adhi Karya,Infrastruktur Jembatan,OPC Type I,Big Bag 1 Ton,3090,3026,1134877,Tepat Waktu
+108,3/17/2026,Jambi,PT Nindya Karya,Kawasan Industri,PCC,Zak 50 Kg,1097,1174,1209975,Tepat Waktu
+109,5/17/2026,Jambi,PT Hutama Karya,Infrastruktur Jalan,OPC Type I,Zak 50 Kg,5331,4734,1230902,Tepat Waktu
+110,2/15/2026,Sumatera Barat,PT Pembangunan Perumahan,Infrastruktur Jalan,OPC Type I,Zak 50 Kg,3365,3680,1277092,Tepat Waktu
+111,12/6/2025,Bengkulu,PT Jaya Konstruksi,Bendungan & Irigasi,PCC,Curah (Bulk),5540,5647,1138870,Tepat Waktu
+112,9/26/2026,Jambi,PT Wijaya Karya,Bendungan & Irigasi,PCC,Zak 50 Kg,5571,5200,1178556,Tepat Waktu
+113,12/21/2025,Sumatera Utara,PT Pembangunan Perumahan,Bendungan & Irigasi,OPC Type II,Big Bag 1 Ton,2701,2849,1136937,Tepat Waktu
+114,1/4/2026,Kepulauan Riau,PT Jaya Konstruksi,Pelabuhan & Dermaga,PCC,Curah (Bulk),3743,3672,1186904,Terlambat
+115,9/25/2026,Sumatera Utara,PT Brantas Abipraya,Infrastruktur Jalan,OPC Type I,Zak 50 Kg,3904,4225,1220179,Terlambat
+116,6/28/2026,Riau,PT Wijaya Karya,Kawasan Industri,OPC Type II,Curah (Bulk),2142,2160,1254345,Tepat Waktu
+117,9/8/2026,Jambi,PT Pembangunan Perumahan,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,5781,5868,1280685,Tepat Waktu
+118,7/1/2026,Kepulauan Riau,PT Nindya Karya,Bendungan & Irigasi,OPC Type II,Big Bag 1 Ton,5278,4954,1204555,Tepat Waktu
+119,4/22/2026,Kepulauan Riau,PT Hutama Karya,Infrastruktur Jalan,OPC Type V,Zak 50 Kg,3961,3862,1140680,Tepat Waktu
+120,11/5/2026,Kepulauan Riau,PT Pembangunan Perumahan,Infrastruktur Jembatan,OPC Type V,Curah (Bulk),5866,5853,1141922,Tepat Waktu
+121,8/5/2026,Sumatera Selatan,PT Nindya Karya,Infrastruktur Jembatan,OPC Type V,Curah (Bulk),3183,2960,1237769,Terlambat
+122,6/22/2026,Bengkulu,PT Nindya Karya,Infrastruktur Jalan,PCC,Curah (Bulk),2995,3212,1226822,Terlambat
+123,6/5/2026,Sumatera Barat,PT Nindya Karya,Infrastruktur Jalan,PCC,Zak 50 Kg,5611,4837,1295559,Tepat Waktu
+124,8/21/2026,Sumatera Barat,PT Adhi Karya,Kawasan Industri,OPC Type I,Big Bag 1 Ton,4682,4332,1140972,Terlambat
+125,10/3/2026,Kepulauan Riau,PT Nindya Karya,Pelabuhan & Dermaga,PCC,Zak 50 Kg,3507,3628,1161128,Terlambat
+126,4/16/2026,Kepulauan Riau,PT Brantas Abipraya,Gedung Komersial,OPC Type II,Zak 50 Kg,4616,4616,1134997,Tepat Waktu
+127,10/17/2026,Sumatera Utara,PT Hutama Karya,Pelabuhan & Dermaga,PCC,Curah (Bulk),3578,3361,1228115,Terlambat
+128,12/8/2025,Jambi,PT Jaya Konstruksi,Ready-Mix / Precast,PCC,Curah (Bulk),2342,2322,1146106,Tepat Waktu
+129,11/1/2026,Sumatera Utara,PT Adhi Karya,Bendungan & Irigasi,OPC Type V,Curah (Bulk),3495,3597,1180350,Tepat Waktu
+130,8/26/2026,Sumatera Utara,PT Pembangunan Perumahan,Kawasan Industri,OPC Type II,Zak 50 Kg,1669,1489,1215975,Tepat Waktu
+131,8/10/2026,Kepulauan Riau,PT Hutama Karya,Gedung Komersial,PCC,Zak 50 Kg,4079,3747,1236135,Tepat Waktu
+132,10/3/2026,Kepulauan Riau,PT Hutama Karya,Pelabuhan & Dermaga,OPC Type II,Big Bag 1 Ton,2069,2121,1149638,Tepat Waktu
+133,4/1/2026,Riau,PT Waskita Karya,Pelabuhan & Dermaga,PCC,Zak 50 Kg,3461,3585,1242721,Tepat Waktu
+134,1/28/2026,Jambi,PT Waskita Karya,Ready-Mix / Precast,OPC Type I,Zak 50 Kg,2325,2501,1236762,Tepat Waktu
+135,4/22/2026,Riau,PT Wijaya Karya,Bendungan & Irigasi,OPC Type I,Curah (Bulk),1921,2083,1206049,Tepat Waktu
+136,8/10/2026,Sumatera Selatan,PT Hutama Karya,Infrastruktur Jalan,OPC Type I,Big Bag 1 Ton,2852,3042,1291883,Terlambat
+137,7/5/2026,Kepulauan Riau,PT Waskita Karya,Gedung Komersial,OPC Type V,Zak 50 Kg,1859,1618,1299341,Terlambat
+138,6/4/2026,Sumatera Selatan,PT Brantas Abipraya,Infrastruktur Jembatan,PCC,Zak 50 Kg,3128,2755,1181053,Tepat Waktu
+139,8/14/2026,Sumatera Barat,PT Waskita Karya,Infrastruktur Jembatan,OPC Type II,Curah (Bulk),2374,2048,1237264,Tepat Waktu
+140,10/4/2026,Sumatera Barat,PT Jaya Konstruksi,Pelabuhan & Dermaga,OPC Type I,Zak 50 Kg,4060,4439,1226674,Terlambat
+141,7/25/2026,Sumatera Selatan,PT Hutama Karya,Kawasan Industri,PCC,Curah (Bulk),4931,5394,1177628,Terlambat
+142,10/10/2026,Jambi,PT Hutama Karya,Infrastruktur Jembatan,OPC Type II,Big Bag 1 Ton,4971,5016,1249079,Terlambat
+143,5/25/2026,Sumatera Barat,PT Pembangunan Perumahan,Bendungan & Irigasi,PCC,Zak 50 Kg,4991,5147,1273707,Tepat Waktu
+144,10/31/2026,Sumatera Utara,PT Adhi Karya,Gedung Komersial,OPC Type V,Big Bag 1 Ton,4436,4793,1210928,Terlambat
+145,8/27/2026,Sumatera Selatan,PT Pembangunan Perumahan,Kawasan Industri,OPC Type II,Zak 50 Kg,4267,4018,1188493,Terlambat
+146,6/15/2026,Bengkulu,PT Hutama Karya,Ready-Mix / Precast,OPC Type I,Zak 50 Kg,3314,2839,1182885,Terlambat
+147,4/29/2026,Bengkulu,PT Jaya Konstruksi,Infrastruktur Jembatan,OPC Type I,Curah (Bulk),3016,2960,1242809,Terlambat
+148,3/6/2026,Sumatera Barat,PT Brantas Abipraya,Gedung Komersial,OPC Type V,Big Bag 1 Ton,3144,3316,1256822,Tepat Waktu
+149,3/10/2026,Kepulauan Riau,PT Waskita Karya,Pelabuhan & Dermaga,OPC Type II,Big Bag 1 Ton,3605,3213,1162078,Tepat Waktu
+150,8/26/2026,Bengkulu,PT Pembangunan Perumahan,Ready-Mix / Precast,OPC Type V,Big Bag 1 Ton,5751,5344,1296809,Tepat Waktu
+151,7/24/2026,Jambi,PT Waskita Karya,Ready-Mix / Precast,PCC,Curah (Bulk),1931,1667,1158933,Tepat Waktu
+152,8/1/2026,Riau,PT Adhi Karya,Gedung Komersial,PCC,Zak 50 Kg,5567,4814,1199646,Terlambat
+153,5/8/2026,Sumatera Barat,PT Waskita Karya,Bendungan & Irigasi,OPC Type II,Curah (Bulk),1574,1697,1193341,Tepat Waktu
+154,12/12/2025,Kepulauan Riau,PT Adhi Karya,Ready-Mix / Precast,PCC,Zak 50 Kg,1259,1343,1278578,Tepat Waktu
+155,2/22/2026,Sumatera Selatan,PT Nindya Karya,Ready-Mix / Precast,PCC,Curah (Bulk),3165,2997,1191820,Tepat Waktu
+156,3/19/2026,Sumatera Barat,PT Brantas Abipraya,Gedung Komersial,OPC Type I,Big Bag 1 Ton,5871,5782,1256394,Tepat Waktu
+157,4/16/2026,Bengkulu,PT Hutama Karya,Kawasan Industri,OPC Type V,Curah (Bulk),5123,5072,1136003,Tepat Waktu
+158,5/5/2026,Jambi,PT Nindya Karya,Pelabuhan & Dermaga,OPC Type II,Big Bag 1 Ton,3289,2797,1277255,Tepat Waktu
+159,1/15/2026,Sumatera Selatan,PT Wijaya Karya,Kawasan Industri,OPC Type II,Big Bag 1 Ton,5356,5155,1159451,Tepat Waktu
+160,2/19/2026,Kepulauan Riau,PT Hutama Karya,Pelabuhan & Dermaga,OPC Type V,Zak 50 Kg,3355,3051,1165742,Tepat Waktu
+161,2/14/2026,Sumatera Utara,PT Hutama Karya,Ready-Mix / Precast,PCC,Curah (Bulk),5288,5532,1244455,Tepat Waktu
+162,2/15/2026,Bengkulu,PT Nindya Karya,Pelabuhan & Dermaga,OPC Type I,Curah (Bulk),2083,2193,1155152,Terlambat
+163,8/15/2026,Sumatera Selatan,PT Jaya Konstruksi,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,4687,3992,1149490,Terlambat
+164,2/2/2026,Sumatera Barat,PT Nindya Karya,Ready-Mix / Precast,OPC Type V,Big Bag 1 Ton,4324,3910,1288596,Tepat Waktu
+165,2/20/2026,Kepulauan Riau,PT Hutama Karya,Bendungan & Irigasi,OPC Type I,Zak 50 Kg,4766,4095,1295452,Tepat Waktu
+166,12/10/2025,Sumatera Barat,PT Adhi Karya,Pelabuhan & Dermaga,OPC Type V,Curah (Bulk),2009,1739,1218007,Tepat Waktu
+167,2/20/2026,Riau,PT Jaya Konstruksi,Infrastruktur Jalan,OPC Type V,Big Bag 1 Ton,3815,3874,1213278,Tepat Waktu
+168,1/4/2026,Riau,PT Nindya Karya,Infrastruktur Jembatan,OPC Type V,Curah (Bulk),1708,1725,1234335,Tepat Waktu
+169,7/15/2026,Kepulauan Riau,PT Nindya Karya,Gedung Komersial,OPC Type V,Curah (Bulk),2945,2588,1246640,Tepat Waktu
+170,10/30/2026,Sumatera Barat,PT Hutama Karya,Pelabuhan & Dermaga,PCC,Curah (Bulk),4039,4087,1227535,Tepat Waktu
+171,10/31/2026,Riau,PT Waskita Karya,Ready-Mix / Precast,OPC Type II,Big Bag 1 Ton,3893,4127,1264983,Terlambat
+172,10/29/2026,Kepulauan Riau,PT Waskita Karya,Kawasan Industri,OPC Type V,Zak 50 Kg,2002,1969,1166970,Tepat Waktu
+173,3/10/2026,Kepulauan Riau,PT Nindya Karya,Infrastruktur Jembatan,PCC,Big Bag 1 Ton,3687,3523,1190281,Terlambat
+174,7/2/2026,Jambi,PT Jaya Konstruksi,Pelabuhan & Dermaga,OPC Type II,Big Bag 1 Ton,2711,2596,1218809,Terlambat
+175,1/5/2026,Jambi,PT Pembangunan Perumahan,Gedung Komersial,OPC Type I,Big Bag 1 Ton,5200,5000,1167743,Terlambat
+176,3/23/2026,Sumatera Selatan,PT Pembangunan Perumahan,Ready-Mix / Precast,PCC,Curah (Bulk),5789,6284,1215202,Tepat Waktu
+177,6/17/2026,Riau,PT Pembangunan Perumahan,Infrastruktur Jembatan,OPC Type V,Curah (Bulk),2818,3010,1235297,Tepat Waktu
+178,6/30/2026,Sumatera Selatan,PT Jaya Konstruksi,Pelabuhan & Dermaga,PCC,Zak 50 Kg,1557,1690,1291579,Tepat Waktu
+179,8/24/2026,Sumatera Selatan,PT Hutama Karya,Gedung Komersial,PCC,Zak 50 Kg,1956,1939,1216884,Tepat Waktu
+180,7/13/2026,Sumatera Selatan,PT Brantas Abipraya,Pelabuhan & Dermaga,OPC Type V,Curah (Bulk),3889,3682,1238075,Terlambat
+181,7/6/2026,Sumatera Utara,PT Adhi Karya,Kawasan Industri,OPC Type II,Curah (Bulk),3959,3703,1134889,Tepat Waktu
+182,5/9/2026,Sumatera Selatan,PT Waskita Karya,Infrastruktur Jembatan,OPC Type II,Zak 50 Kg,3022,2811,1253030,Tepat Waktu
+183,12/23/2025,Riau,PT Pembangunan Perumahan,Pelabuhan & Dermaga,OPC Type I,Big Bag 1 Ton,3215,2888,1171930,Tepat Waktu
+184,9/7/2026,Jambi,PT Hutama Karya,Pelabuhan & Dermaga,OPC Type V,Zak 50 Kg,3202,3036,1298665,Tepat Waktu
+185,12/9/2025,Bengkulu,PT Nindya Karya,Pelabuhan & Dermaga,OPC Type V,Big Bag 1 Ton,2970,2530,1293509,Tepat Waktu
+186,10/3/2026,Bengkulu,PT Waskita Karya,Bendungan & Irigasi,OPC Type I,Big Bag 1 Ton,4756,4977,1277924,Tepat Waktu
+187,5/15/2026,Jambi,PT Hutama Karya,Kawasan Industri,OPC Type V,Big Bag 1 Ton,3351,2887,1255677,Tepat Waktu
+188,3/16/2026,Jambi,PT Brantas Abipraya,Ready-Mix / Precast,OPC Type V,Big Bag 1 Ton,1190,1271,1241464,Tepat Waktu
+189,6/12/2026,Sumatera Barat,PT Adhi Karya,Ready-Mix / Precast,OPC Type I,Zak 50 Kg,1105,1038,1155443,Terlambat
+190,10/22/2026,Sumatera Selatan,PT Adhi Karya,Infrastruktur Jembatan,OPC Type II,Zak 50 Kg,5431,4999,1163784,Terlambat
+191,9/3/2026,Jambi,PT Nindya Karya,Infrastruktur Jembatan,OPC Type II,Curah (Bulk),3755,4014,1150540,Tepat Waktu
+192,9/7/2026,Kepulauan Riau,PT Pembangunan Perumahan,Ready-Mix / Precast,OPC Type V,Zak 50 Kg,4373,4225,1287751,Tepat Waktu
+193,6/4/2026,Sumatera Utara,PT Hutama Karya,Pelabuhan & Dermaga,PCC,Big Bag 1 Ton,3505,3041,1204870,Tepat Waktu
+194,6/4/2026,Sumatera Selatan,PT Brantas Abipraya,Infrastruktur Jembatan,OPC Type V,Big Bag 1 Ton,3952,4209,1215916,Terlambat
+195,1/24/2026,Bengkulu,PT Adhi Karya,Infrastruktur Jalan,PCC,Big Bag 1 Ton,5048,5151,1256837,Tepat Waktu
+196,4/2/2026,Jambi,PT Wijaya Karya,Gedung Komersial,OPC Type II,Curah (Bulk),2491,2134,1284235,Tepat Waktu
+197,5/9/2026,Sumatera Utara,PT Wijaya Karya,Gedung Komersial,OPC Type V,Zak 50 Kg,5244,5359,1220577,Terlambat
+198,2/21/2026,Sumatera Barat,PT Wijaya Karya,Gedung Komersial,OPC Type V,Curah (Bulk),3799,3964,1292427,Tepat Waktu
+199,6/24/2026,Jambi,PT Pembangunan Perumahan,Infrastruktur Jembatan,OPC Type II,Zak 50 Kg,4373,4710,1195098,Terlambat
+200,4/29/2026,Jambi,PT Jaya Konstruksi,Kawasan Industri,OPC Type II,Curah (Bulk),2404,2059,1142201,Terlambat
+201,11/10/2026,Jambi,PT Hutama Karya,Infrastruktur Jalan,OPC Type V,Zak 50 Kg,4437,4071,1226059,Tepat Waktu
+202,8/31/2026,Sumatera Barat,PT Jaya Konstruksi,Gedung Komersial,OPC Type II,Curah (Bulk),1989,1967,1292199,Tepat Waktu
+203,4/30/2026,Riau,PT Wijaya Karya,Pelabuhan & Dermaga,OPC Type I,Big Bag 1 Ton,2750,2969,1245384,Tepat Waktu
+204,2/7/2026,Riau,PT Nindya Karya,Infrastruktur Jembatan,PCC,Zak 50 Kg,4007,3657,1261318,Tepat Waktu
+205,4/8/2026,Jambi,PT Nindya Karya,Bendungan & Irigasi,PCC,Zak 50 Kg,1841,1758,1212973,Tepat Waktu
+206,9/24/2026,Sumatera Selatan,PT Wijaya Karya,Kawasan Industri,OPC Type II,Zak 50 Kg,1850,1968,1160002,Tepat Waktu
+207,11/11/2026,Sumatera Barat,PT Waskita Karya,Ready-Mix / Precast,OPC Type I,Zak 50 Kg,1082,1035,1204052,Tepat Waktu
+208,8/19/2026,Jambi,PT Adhi Karya,Pelabuhan & Dermaga,PCC,Zak 50 Kg,1272,1352,1172098,Terlambat
+209,6/10/2026,Riau,PT Wijaya Karya,Gedung Komersial,PCC,Zak 50 Kg,5355,5323,1225649,Tepat Waktu
+210,9/17/2026,Kepulauan Riau,PT Pembangunan Perumahan,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,4401,4652,1159806,Tepat Waktu
+211,10/31/2026,Sumatera Selatan,PT Brantas Abipraya,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,3950,4035,1240505,Terlambat
+212,4/6/2026,Sumatera Selatan,PT Waskita Karya,Bendungan & Irigasi,OPC Type V,Zak 50 Kg,1593,1505,1167177,Tepat Waktu
+213,5/31/2026,Riau,PT Pembangunan Perumahan,Pelabuhan & Dermaga,OPC Type V,Big Bag 1 Ton,3504,3060,1270284,Tepat Waktu
+214,1/30/2026,Kepulauan Riau,PT Brantas Abipraya,Infrastruktur Jalan,OPC Type II,Curah (Bulk),4531,4513,1190628,Tepat Waktu
+215,5/29/2026,Jambi,PT Adhi Karya,Ready-Mix / Precast,OPC Type I,Zak 50 Kg,1979,2102,1279946,Terlambat
+216,4/1/2026,Kepulauan Riau,PT Jaya Konstruksi,Infrastruktur Jalan,OPC Type II,Big Bag 1 Ton,5342,5396,1273288,Tepat Waktu
+217,7/10/2026,Kepulauan Riau,PT Wijaya Karya,Gedung Komersial,OPC Type V,Big Bag 1 Ton,5700,5560,1273338,Terlambat
+218,12/30/2025,Bengkulu,PT Adhi Karya,Pelabuhan & Dermaga,OPC Type I,Big Bag 1 Ton,1290,1175,1287333,Tepat Waktu
+219,7/11/2026,Riau,PT Nindya Karya,Ready-Mix / Precast,OPC Type V,Zak 50 Kg,1949,1690,1170515,Tepat Waktu
+220,12/31/2025,Sumatera Selatan,PT Nindya Karya,Bendungan & Irigasi,OPC Type II,Curah (Bulk),3037,3116,1211515,Tepat Waktu
+221,4/3/2026,Sumatera Selatan,PT Jaya Konstruksi,Infrastruktur Jalan,PCC,Zak 50 Kg,4938,4970,1254128,Tepat Waktu
+222,11/28/2026,Bengkulu,PT Hutama Karya,Pelabuhan & Dermaga,OPC Type V,Curah (Bulk),1870,1938,1196492,Tepat Waktu
+223,10/11/2026,Jambi,PT Pembangunan Perumahan,Infrastruktur Jembatan,OPC Type II,Zak 50 Kg,3244,3255,1162596,Tepat Waktu
+224,7/6/2026,Bengkulu,PT Brantas Abipraya,Kawasan Industri,OPC Type II,Zak 50 Kg,4586,4383,1185884,Tepat Waktu
+225,9/27/2026,Bengkulu,PT Brantas Abipraya,Infrastruktur Jalan,OPC Type I,Big Bag 1 Ton,5126,5241,1181863,Tepat Waktu
+226,3/28/2026,Jambi,PT Brantas Abipraya,Pelabuhan & Dermaga,OPC Type V,Zak 50 Kg,1648,1587,1203730,Terlambat
+227,1/1/2026,Bengkulu,PT Pembangunan Perumahan,Gedung Komersial,OPC Type V,Big Bag 1 Ton,5670,5207,1292030,Tepat Waktu
+228,6/13/2026,Sumatera Selatan,PT Wijaya Karya,Infrastruktur Jalan,OPC Type V,Curah (Bulk),3658,3573,1293803,Tepat Waktu
+229,7/8/2026,Kepulauan Riau,PT Brantas Abipraya,Kawasan Industri,OPC Type II,Big Bag 1 Ton,3000,3135,1227050,Tepat Waktu
+230,7/26/2026,Sumatera Utara,PT Wijaya Karya,Bendungan & Irigasi,PCC,Zak 50 Kg,4095,4298,1271144,Tepat Waktu
+231,8/19/2026,Sumatera Barat,PT Wijaya Karya,Infrastruktur Jembatan,PCC,Zak 50 Kg,5483,4922,1204283,Tepat Waktu
+232,6/22/2026,Riau,PT Waskita Karya,Infrastruktur Jalan,OPC Type V,Curah (Bulk),5931,5465,1160108,Tepat Waktu
+233,5/1/2026,Sumatera Utara,PT Nindya Karya,Kawasan Industri,OPC Type V,Curah (Bulk),4870,4433,1154334,Tepat Waktu
+234,9/8/2026,Bengkulu,PT Brantas Abipraya,Ready-Mix / Precast,OPC Type V,Big Bag 1 Ton,2175,1868,1146291,Tepat Waktu
+235,1/1/2026,Sumatera Barat,PT Brantas Abipraya,Pelabuhan & Dermaga,PCC,Big Bag 1 Ton,2214,2417,1132296,Tepat Waktu
+236,2/7/2026,Sumatera Selatan,PT Brantas Abipraya,Infrastruktur Jembatan,OPC Type II,Curah (Bulk),5506,5179,1270716,Tepat Waktu
+237,8/4/2026,Riau,PT Waskita Karya,Ready-Mix / Precast,PCC,Curah (Bulk),2050,1880,1238504,Terlambat
+238,8/28/2026,Kepulauan Riau,PT Wijaya Karya,Gedung Komersial,OPC Type I,Big Bag 1 Ton,4698,4861,1265116,Tepat Waktu
+239,4/2/2026,Riau,PT Pembangunan Perumahan,Pelabuhan & Dermaga,OPC Type II,Zak 50 Kg,5883,5946,1205212,Tepat Waktu
+240,8/28/2026,Sumatera Barat,PT Waskita Karya,Infrastruktur Jembatan,PCC,Curah (Bulk),1835,1620,1251689,Tepat Waktu
+241,2/27/2026,Sumatera Barat,PT Adhi Karya,Kawasan Industri,OPC Type I,Big Bag 1 Ton,4551,4354,1247090,Tepat Waktu
+242,4/12/2026,Sumatera Barat,PT Wijaya Karya,Gedung Komersial,OPC Type II,Zak 50 Kg,1220,1046,1190432,Tepat Waktu
+243,5/17/2026,Bengkulu,PT Pembangunan Perumahan,Gedung Komersial,OPC Type I,Big Bag 1 Ton,4326,4634,1249786,Tepat Waktu
+244,8/24/2026,Sumatera Barat,PT Pembangunan Perumahan,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,5864,5748,1296500,Tepat Waktu
+245,10/2/2026,Sumatera Utara,PT Pembangunan Perumahan,Gedung Komersial,PCC,Curah (Bulk),2978,3256,1221634,Tepat Waktu
+246,4/9/2026,Sumatera Selatan,PT Hutama Karya,Ready-Mix / Precast,OPC Type V,Zak 50 Kg,5710,5368,1146533,Tepat Waktu
+247,3/3/2026,Sumatera Selatan,PT Adhi Karya,Infrastruktur Jalan,OPC Type II,Big Bag 1 Ton,1816,1558,1281886,Tepat Waktu
+248,10/23/2026,Sumatera Utara,PT Jaya Konstruksi,Gedung Komersial,OPC Type I,Big Bag 1 Ton,3766,3920,1254788,Tepat Waktu
+249,6/20/2026,Sumatera Selatan,PT Jaya Konstruksi,Infrastruktur Jembatan,OPC Type II,Big Bag 1 Ton,5803,5196,1206111,Terlambat
+250,6/10/2026,Sumatera Barat,PT Pembangunan Perumahan,Ready-Mix / Precast,OPC Type V,Zak 50 Kg,1435,1481,1235644,Tepat Waktu
+251,11/13/2026,Riau,PT Waskita Karya,Bendungan & Irigasi,OPC Type II,Zak 50 Kg,4024,3659,1179677,Tepat Waktu
+252,8/14/2026,Bengkulu,PT Hutama Karya,Ready-Mix / Precast,PCC,Big Bag 1 Ton,2182,2064,1254701,Terlambat
+253,3/29/2026,Bengkulu,PT Wijaya Karya,Bendungan & Irigasi,PCC,Zak 50 Kg,4711,4850,1287865,Tepat Waktu
+254,10/10/2026,Riau,PT Wijaya Karya,Infrastruktur Jembatan,OPC Type V,Curah (Bulk),1687,1553,1236000,Terlambat
+255,12/10/2025,Sumatera Barat,PT Waskita Karya,Gedung Komersial,OPC Type II,Curah (Bulk),2040,1828,1133182,Tepat Waktu
+256,5/9/2026,Sumatera Selatan,PT Wijaya Karya,Bendungan & Irigasi,PCC,Big Bag 1 Ton,3729,4067,1158461,Tepat Waktu
+257,8/6/2026,Sumatera Barat,PT Jaya Konstruksi,Infrastruktur Jembatan,PCC,Curah (Bulk),2408,2343,1206050,Terlambat
+258,3/31/2026,Jambi,PT Jaya Konstruksi,Kawasan Industri,PCC,Curah (Bulk),3248,3433,1263013,Tepat Waktu
+259,12/2/2025,Jambi,PT Wijaya Karya,Ready-Mix / Precast,OPC Type I,Big Bag 1 Ton,2342,2568,1237405,Tepat Waktu
+260,11/23/2026,Bengkulu,PT Waskita Karya,Ready-Mix / Precast,OPC Type II,Curah (Bulk),2227,2027,1222516,Tepat Waktu
+261,9/6/2026,Kepulauan Riau,PT Jaya Konstruksi,Ready-Mix / Precast,OPC Type V,Zak 50 Kg,2355,2517,1213116,Tepat Waktu
+262,12/13/2025,Riau,PT Waskita Karya,Infrastruktur Jembatan,PCC,Big Bag 1 Ton,2347,2346,1189124,Terlambat
+263,9/2/2026,Sumatera Utara,PT Wijaya Karya,Pelabuhan & Dermaga,OPC Type I,Curah (Bulk),5186,5106,1272993,Terlambat
+264,10/11/2026,Sumatera Barat,PT Hutama Karya,Ready-Mix / Precast,OPC Type I,Curah (Bulk),1493,1306,1145422,Terlambat
+265,7/27/2026,Jambi,PT Nindya Karya,Infrastruktur Jembatan,OPC Type I,Curah (Bulk),5789,5999,1231955,Tepat Waktu
+266,8/26/2026,Riau,PT Nindya Karya,Gedung Komersial,OPC Type II,Big Bag 1 Ton,3885,3724,1253760,Tepat Waktu
+267,8/14/2026,Sumatera Utara,PT Nindya Karya,Ready-Mix / Precast,PCC,Curah (Bulk),2029,1813,1254074,Tepat Waktu
+268,11/11/2026,Kepulauan Riau,PT Waskita Karya,Pelabuhan & Dermaga,OPC Type II,Zak 50 Kg,1257,1249,1259561,Terlambat
+269,5/19/2026,Sumatera Barat,PT Jaya Konstruksi,Pelabuhan & Dermaga,OPC Type V,Curah (Bulk),1484,1451,1256072,Tepat Waktu
+270,5/1/2026,Bengkulu,PT Nindya Karya,Infrastruktur Jalan,PCC,Big Bag 1 Ton,2970,3251,1143756,Tepat Waktu
+271,5/1/2026,Bengkulu,PT Wijaya Karya,Ready-Mix / Precast,OPC Type II,Zak 50 Kg,2734,2927,1231467,Tepat Waktu
+272,12/27/2025,Sumatera Barat,PT Waskita Karya,Bendungan & Irigasi,OPC Type I,Curah (Bulk),2750,2505,1154174,Tepat Waktu
+273,10/8/2026,Sumatera Utara,PT Wijaya Karya,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,4213,3707,1247931,Terlambat
+274,5/14/2026,Sumatera Utara,PT Jaya Konstruksi,Infrastruktur Jalan,OPC Type II,Zak 50 Kg,3408,3423,1205436,Tepat Waktu
+275,7/29/2026,Kepulauan Riau,PT Nindya Karya,Ready-Mix / Precast,OPC Type V,Big Bag 1 Ton,4527,4610,1181644,Tepat Waktu
+276,7/19/2026,Jambi,PT Nindya Karya,Infrastruktur Jalan,OPC Type I,Curah (Bulk),4865,4840,1231789,Tepat Waktu
+277,8/13/2026,Sumatera Selatan,PT Pembangunan Perumahan,Infrastruktur Jembatan,PCC,Zak 50 Kg,3005,3239,1234131,Tepat Waktu
+278,3/28/2026,Jambi,PT Wijaya Karya,Gedung Komersial,PCC,Curah (Bulk),3439,3773,1182288,Tepat Waktu
+279,9/11/2026,Sumatera Utara,PT Brantas Abipraya,Infrastruktur Jalan,PCC,Zak 50 Kg,4882,5202,1181057,Tepat Waktu
+280,1/4/2026,Sumatera Barat,PT Brantas Abipraya,Infrastruktur Jembatan,OPC Type V,Curah (Bulk),1467,1609,1295658,Tepat Waktu
+281,9/27/2026,Bengkulu,PT Hutama Karya,Infrastruktur Jalan,OPC Type V,Zak 50 Kg,2102,2208,1292388,Tepat Waktu
+282,4/7/2026,Bengkulu,PT Waskita Karya,Ready-Mix / Precast,OPC Type V,Curah (Bulk),2379,2544,1147259,Tepat Waktu
+283,6/25/2026,Sumatera Selatan,PT Brantas Abipraya,Pelabuhan & Dermaga,OPC Type II,Zak 50 Kg,3946,3907,1242626,Tepat Waktu
+284,4/23/2026,Sumatera Barat,PT Adhi Karya,Infrastruktur Jembatan,OPC Type V,Zak 50 Kg,3572,3491,1257024,Terlambat
+285,10/17/2026,Sumatera Utara,PT Brantas Abipraya,Bendungan & Irigasi,OPC Type II,Curah (Bulk),4258,3886,1151028,Tepat Waktu
+286,12/16/2025,Sumatera Barat,PT Hutama Karya,Bendungan & Irigasi,OPC Type II,Curah (Bulk),5712,5243,1287215,Tepat Waktu
+287,7/4/2026,Sumatera Barat,PT Pembangunan Perumahan,Infrastruktur Jalan,OPC Type V,Zak 50 Kg,1751,1916,1287585,Tepat Waktu
+288,11/15/2026,Jambi,PT Pembangunan Perumahan,Gedung Komersial,OPC Type II,Big Bag 1 Ton,2380,2130,1157933,Terlambat
+289,3/21/2026,Sumatera Utara,PT Hutama Karya,Pelabuhan & Dermaga,PCC,Zak 50 Kg,2089,1830,1295305,Tepat Waktu
+290,6/9/2026,Sumatera Selatan,PT Jaya Konstruksi,Infrastruktur Jalan,PCC,Curah (Bulk),3292,3546,1282693,Tepat Waktu
+291,9/29/2026,Sumatera Barat,PT Pembangunan Perumahan,Infrastruktur Jembatan,OPC Type V,Zak 50 Kg,4410,3906,1271217,Tepat Waktu
+292,3/28/2026,Jambi,PT Brantas Abipraya,Pelabuhan & Dermaga,OPC Type V,Curah (Bulk),1986,1808,1271425,Tepat Waktu
+293,1/29/2026,Bengkulu,PT Jaya Konstruksi,Bendungan & Irigasi,OPC Type II,Zak 50 Kg,1706,1457,1227690,Terlambat
+294,1/24/2026,Bengkulu,PT Nindya Karya,Infrastruktur Jalan,OPC Type I,Curah (Bulk),3226,3325,1209332,Tepat Waktu
+295,6/2/2026,Riau,PT Pembangunan Perumahan,Gedung Komersial,PCC,Big Bag 1 Ton,3222,3151,1266065,Tepat Waktu
+296,12/5/2025,Jambi,PT Pembangunan Perumahan,Ready-Mix / Precast,PCC,Curah (Bulk),3826,3767,1133099,Tepat Waktu
+297,10/29/2026,Bengkulu,PT Wijaya Karya,Kawasan Industri,OPC Type V,Zak 50 Kg,4044,4321,1222388,Terlambat
+298,10/18/2026,Bengkulu,PT Wijaya Karya,Bendungan & Irigasi,OPC Type II,Big Bag 1 Ton,2780,2683,1147504,Tepat Waktu
+299,11/14/2026,Kepulauan Riau,PT Jaya Konstruksi,Kawasan Industri,OPC Type II,Curah (Bulk),4524,4110,1248530,Terlambat
+300,11/21/2026,Sumatera Selatan,PT Pembangunan Perumahan,Pelabuhan & Dermaga,PCC,Zak 50 Kg,1453,1526,1258157,Tepat Waktu
+301,3/10/2026,Sumatera Utara,PT Waskita Karya,Pelabuhan & Dermaga,OPC Type II,Zak 50 Kg,1532,1597,1171693,Tepat Waktu
+302,12/29/2025,Kepulauan Riau,PT Jaya Konstruksi,Kawasan Industri,PCC,Curah (Bulk),3698,3911,1134147,Terlambat
+303,10/3/2026,Sumatera Selatan,PT Wijaya Karya,Pelabuhan & Dermaga,OPC Type II,Big Bag 1 Ton,5483,5892,1138161,Tepat Waktu
+304,7/6/2026,Sumatera Utara,PT Wijaya Karya,Pelabuhan & Dermaga,OPC Type V,Zak 50 Kg,4893,4763,1178811,Tepat Waktu
+305,4/12/2026,Jambi,PT Nindya Karya,Bendungan & Irigasi,PCC,Zak 50 Kg,3959,3457,1217955,Tepat Waktu
+306,8/7/2026,Sumatera Selatan,PT Jaya Konstruksi,Kawasan Industri,OPC Type I,Big Bag 1 Ton,4640,4675,1294424,Terlambat
+307,8/12/2026,Sumatera Selatan,PT Jaya Konstruksi,Infrastruktur Jembatan,OPC Type II,Curah (Bulk),2567,2437,1259712,Terlambat
+308,4/17/2026,Bengkulu,PT Jaya Konstruksi,Ready-Mix / Precast,PCC,Zak 50 Kg,3202,2886,1204629,Tepat Waktu
+309,9/9/2026,Sumatera Barat,PT Nindya Karya,Pelabuhan & Dermaga,OPC Type V,Curah (Bulk),4875,4616,1191632,Tepat Waktu
+310,9/8/2026,Sumatera Selatan,PT Waskita Karya,Kawasan Industri,OPC Type II,Zak 50 Kg,2608,2754,1277898,Tepat Waktu
+311,9/23/2026,Kepulauan Riau,PT Nindya Karya,Bendungan & Irigasi,OPC Type V,Curah (Bulk),5213,5069,1272599,Terlambat
+312,12/3/2025,Bengkulu,PT Adhi Karya,Infrastruktur Jalan,OPC Type V,Zak 50 Kg,5317,4931,1190177,Tepat Waktu
+313,4/23/2026,Riau,PT Hutama Karya,Kawasan Industri,PCC,Big Bag 1 Ton,4001,4076,1214865,Tepat Waktu
+314,7/17/2026,Sumatera Barat,PT Waskita Karya,Gedung Komersial,OPC Type V,Big Bag 1 Ton,1502,1369,1212437,Terlambat
+315,7/7/2026,Sumatera Barat,PT Waskita Karya,Ready-Mix / Precast,OPC Type V,Zak 50 Kg,3593,3532,1259772,Terlambat
+316,3/1/2026,Sumatera Selatan,PT Nindya Karya,Kawasan Industri,OPC Type V,Big Bag 1 Ton,4963,5203,1157403,Tepat Waktu
+317,10/17/2026,Sumatera Utara,PT Hutama Karya,Bendungan & Irigasi,OPC Type V,Curah (Bulk),4444,4119,1209705,Tepat Waktu
+318,5/24/2026,Sumatera Utara,PT Hutama Karya,Kawasan Industri,OPC Type I,Big Bag 1 Ton,1445,1344,1239140,Tepat Waktu
+319,10/28/2026,Kepulauan Riau,PT Nindya Karya,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,2735,2740,1252548,Terlambat
+320,12/18/2025,Bengkulu,PT Nindya Karya,Kawasan Industri,PCC,Zak 50 Kg,1126,1061,1183797,Tepat Waktu
+321,6/23/2026,Sumatera Barat,PT Wijaya Karya,Kawasan Industri,OPC Type I,Big Bag 1 Ton,4890,4424,1269444,Tepat Waktu
+322,1/25/2026,Jambi,PT Adhi Karya,Kawasan Industri,OPC Type I,Curah (Bulk),4826,4591,1277501,Tepat Waktu
+323,10/10/2026,Jambi,PT Hutama Karya,Gedung Komersial,OPC Type I,Curah (Bulk),4803,4129,1205390,Tepat Waktu
+324,6/19/2026,Jambi,PT Waskita Karya,Ready-Mix / Precast,OPC Type II,Zak 50 Kg,1232,1146,1136944,Terlambat
+325,11/21/2026,Riau,PT Nindya Karya,Kawasan Industri,OPC Type I,Big Bag 1 Ton,5910,6295,1251583,Terlambat
+326,12/19/2025,Riau,PT Hutama Karya,Ready-Mix / Precast,PCC,Big Bag 1 Ton,4762,4219,1173409,Terlambat
+327,5/2/2026,Kepulauan Riau,PT Jaya Konstruksi,Infrastruktur Jalan,OPC Type I,Zak 50 Kg,1369,1248,1170449,Tepat Waktu
+328,7/29/2026,Kepulauan Riau,PT Wijaya Karya,Infrastruktur Jembatan,OPC Type II,Curah (Bulk),2079,1944,1259476,Tepat Waktu
+329,9/23/2026,Sumatera Selatan,PT Nindya Karya,Pelabuhan & Dermaga,OPC Type V,Big Bag 1 Ton,1837,1917,1259767,Tepat Waktu
+330,6/27/2026,Sumatera Utara,PT Brantas Abipraya,Infrastruktur Jembatan,OPC Type V,Curah (Bulk),1823,1877,1278387,Tepat Waktu
+331,2/19/2026,Sumatera Selatan,PT Jaya Konstruksi,Kawasan Industri,OPC Type V,Curah (Bulk),2647,2523,1291544,Tepat Waktu
+332,10/3/2026,Bengkulu,PT Waskita Karya,Infrastruktur Jalan,OPC Type V,Big Bag 1 Ton,5102,4715,1146063,Tepat Waktu
+333,7/21/2026,Jambi,PT Brantas Abipraya,Infrastruktur Jalan,OPC Type II,Big Bag 1 Ton,3334,3188,1159558,Tepat Waktu
+334,5/1/2026,Sumatera Barat,PT Nindya Karya,Pelabuhan & Dermaga,PCC,Curah (Bulk),1560,1453,1276110,Terlambat
+335,12/28/2025,Bengkulu,PT Hutama Karya,Ready-Mix / Precast,OPC Type II,Big Bag 1 Ton,4982,4694,1188203,Tepat Waktu
+336,11/14/2026,Sumatera Barat,PT Adhi Karya,Kawasan Industri,OPC Type II,Zak 50 Kg,5446,5897,1189877,Tepat Waktu
+337,1/5/2026,Bengkulu,PT Jaya Konstruksi,Gedung Komersial,OPC Type II,Curah (Bulk),4410,4813,1247736,Tepat Waktu
+338,10/14/2026,Kepulauan Riau,PT Hutama Karya,Kawasan Industri,OPC Type V,Zak 50 Kg,2429,2138,1266340,Terlambat
+339,8/28/2026,Sumatera Utara,PT Jaya Konstruksi,Gedung Komersial,PCC,Zak 50 Kg,3960,3624,1139479,Tepat Waktu
+340,1/8/2026,Sumatera Selatan,PT Brantas Abipraya,Pelabuhan & Dermaga,PCC,Big Bag 1 Ton,4143,3910,1169395,Tepat Waktu
+341,2/17/2026,Kepulauan Riau,PT Brantas Abipraya,Gedung Komersial,OPC Type I,Zak 50 Kg,5400,4597,1255409,Tepat Waktu
+342,9/9/2026,Sumatera Selatan,PT Nindya Karya,Gedung Komersial,PCC,Curah (Bulk),1208,1307,1169018,Tepat Waktu
+343,6/27/2026,Sumatera Selatan,PT Nindya Karya,Bendungan & Irigasi,PCC,Curah (Bulk),5683,5830,1186724,Tepat Waktu
+344,10/3/2026,Riau,PT Waskita Karya,Infrastruktur Jembatan,PCC,Big Bag 1 Ton,2091,1841,1292986,Tepat Waktu
+345,11/16/2026,Sumatera Utara,PT Waskita Karya,Gedung Komersial,PCC,Big Bag 1 Ton,1590,1707,1278278,Tepat Waktu
+346,2/10/2026,Sumatera Selatan,PT Wijaya Karya,Infrastruktur Jembatan,OPC Type II,Curah (Bulk),4507,3948,1155454,Tepat Waktu
+347,9/19/2026,Jambi,PT Nindya Karya,Infrastruktur Jalan,OPC Type V,Curah (Bulk),4797,4329,1153966,Tepat Waktu
+348,10/25/2026,Sumatera Barat,PT Nindya Karya,Ready-Mix / Precast,PCC,Zak 50 Kg,1643,1462,1219036,Tepat Waktu
+349,1/23/2026,Riau,PT Hutama Karya,Infrastruktur Jalan,PCC,Big Bag 1 Ton,3652,3659,1178408,Tepat Waktu
+350,10/25/2026,Sumatera Utara,PT Nindya Karya,Kawasan Industri,OPC Type I,Curah (Bulk),2127,2141,1221646,Tepat Waktu
+351,6/7/2026,Sumatera Barat,PT Hutama Karya,Bendungan & Irigasi,PCC,Zak 50 Kg,1264,1122,1172226,Tepat Waktu
+352,5/30/2026,Sumatera Barat,PT Adhi Karya,Bendungan & Irigasi,OPC Type II,Big Bag 1 Ton,3156,3263,1132581,Tepat Waktu
+353,5/10/2026,Kepulauan Riau,PT Jaya Konstruksi,Kawasan Industri,OPC Type V,Curah (Bulk),5250,4804,1215699,Tepat Waktu
+354,12/5/2025,Sumatera Selatan,PT Waskita Karya,Pelabuhan & Dermaga,OPC Type V,Zak 50 Kg,2329,2070,1254744,Tepat Waktu
+355,9/3/2026,Riau,PT Jaya Konstruksi,Ready-Mix / Precast,OPC Type V,Zak 50 Kg,1965,1672,1229398,Tepat Waktu
+356,12/6/2025,Jambi,PT Adhi Karya,Ready-Mix / Precast,OPC Type II,Curah (Bulk),2392,2116,1147748,Tepat Waktu
+357,10/5/2026,Kepulauan Riau,PT Nindya Karya,Ready-Mix / Precast,PCC,Curah (Bulk),5189,4641,1271104,Tepat Waktu
+358,4/8/2026,Sumatera Selatan,PT Waskita Karya,Infrastruktur Jalan,OPC Type V,Big Bag 1 Ton,4544,3963,1194488,Tepat Waktu
+359,8/11/2026,Jambi,PT Hutama Karya,Pelabuhan & Dermaga,OPC Type I,Curah (Bulk),3309,3045,1176434,Tepat Waktu
+360,9/10/2026,Sumatera Barat,PT Nindya Karya,Pelabuhan & Dermaga,OPC Type II,Curah (Bulk),3412,3318,1231405,Tepat Waktu
+361,11/8/2026,Bengkulu,PT Hutama Karya,Infrastruktur Jalan,PCC,Curah (Bulk),4446,4627,1174135,Tepat Waktu
+362,12/9/2025,Bengkulu,PT Pembangunan Perumahan,Infrastruktur Jembatan,OPC Type V,Big Bag 1 Ton,5957,5840,1192251,Tepat Waktu
+363,4/7/2026,Bengkulu,PT Hutama Karya,Ready-Mix / Precast,PCC,Big Bag 1 Ton,2609,2517,1180624,Terlambat
+364,9/6/2026,Bengkulu,PT Wijaya Karya,Infrastruktur Jalan,OPC Type II,Big Bag 1 Ton,5082,4965,1136273,Terlambat
+365,1/18/2026,Kepulauan Riau,PT Adhi Karya,Pelabuhan & Dermaga,OPC Type I,Curah (Bulk),5037,5173,1194141,Tepat Waktu
+366,7/19/2026,Jambi,PT Brantas Abipraya,Bendungan & Irigasi,OPC Type II,Zak 50 Kg,4756,4087,1237646,Tepat Waktu
+367,4/13/2026,Sumatera Barat,PT Brantas Abipraya,Kawasan Industri,PCC,Curah (Bulk),5008,5306,1206635,Tepat Waktu
+368,12/10/2025,Sumatera Selatan,PT Waskita Karya,Infrastruktur Jembatan,OPC Type I,Big Bag 1 Ton,2633,2246,1147661,Tepat Waktu
+369,9/6/2026,Riau,PT Pembangunan Perumahan,Kawasan Industri,OPC Type II,Big Bag 1 Ton,3248,3003,1160086,Tepat Waktu
+370,9/2/2026,Kepulauan Riau,PT Brantas Abipraya,Bendungan & Irigasi,OPC Type II,Big Bag 1 Ton,1243,1296,1172656,Tepat Waktu
+371,2/6/2026,Sumatera Barat,PT Waskita Karya,Gedung Komersial,OPC Type I,Big Bag 1 Ton,3785,3366,1140100,Tepat Waktu
+372,4/20/2026,Sumatera Barat,PT Hutama Karya,Kawasan Industri,OPC Type V,Big Bag 1 Ton,4359,4653,1157794,Tepat Waktu
+373,12/3/2025,Sumatera Selatan,PT Hutama Karya,Infrastruktur Jembatan,PCC,Big Bag 1 Ton,1637,1516,1191473,Tepat Waktu
+374,5/18/2026,Sumatera Utara,PT Hutama Karya,Gedung Komersial,OPC Type I,Zak 50 Kg,4607,4205,1232760,Tepat Waktu
+375,6/8/2026,Kepulauan Riau,PT Pembangunan Perumahan,Ready-Mix / Precast,OPC Type I,Big Bag 1 Ton,2471,2251,1174447,Tepat Waktu
+376,6/13/2026,Jambi,PT Hutama Karya,Infrastruktur Jembatan,OPC Type V,Zak 50 Kg,1228,1248,1272333,Tepat Waktu
+377,11/3/2026,Sumatera Utara,PT Wijaya Karya,Bendungan & Irigasi,PCC,Big Bag 1 Ton,2375,2347,1253974,Tepat Waktu
+378,9/6/2026,Bengkulu,PT Brantas Abipraya,Infrastruktur Jalan,PCC,Curah (Bulk),4876,5329,1229581,Tepat Waktu
+379,11/5/2026,Jambi,PT Brantas Abipraya,Bendungan & Irigasi,OPC Type I,Curah (Bulk),1244,1188,1256856,Tepat Waktu
+380,8/24/2026,Sumatera Barat,PT Hutama Karya,Bendungan & Irigasi,OPC Type I,Zak 50 Kg,1900,1741,1293350,Terlambat
+381,7/7/2026,Sumatera Selatan,PT Hutama Karya,Pelabuhan & Dermaga,OPC Type V,Big Bag 1 Ton,2876,2860,1222427,Tepat Waktu
+382,5/7/2026,Sumatera Barat,PT Wijaya Karya,Infrastruktur Jembatan,PCC,Zak 50 Kg,4427,4665,1167360,Tepat Waktu
+383,4/10/2026,Riau,PT Adhi Karya,Ready-Mix / Precast,OPC Type V,Big Bag 1 Ton,2840,2858,1182695,Tepat Waktu
+384,4/7/2026,Kepulauan Riau,PT Brantas Abipraya,Kawasan Industri,OPC Type II,Zak 50 Kg,4289,4314,1189160,Terlambat
+385,7/25/2026,Riau,PT Hutama Karya,Kawasan Industri,PCC,Curah (Bulk),1042,919,1226171,Tepat Waktu
+386,10/3/2026,Sumatera Utara,PT Brantas Abipraya,Kawasan Industri,OPC Type II,Zak 50 Kg,3455,3087,1207778,Tepat Waktu
+387,3/3/2026,Riau,PT Jaya Konstruksi,Gedung Komersial,OPC Type V,Big Bag 1 Ton,4432,3825,1297981,Tepat Waktu
+388,4/25/2026,Bengkulu,PT Pembangunan Perumahan,Bendungan & Irigasi,OPC Type II,Curah (Bulk),4753,5037,1158055,Tepat Waktu
+389,5/1/2026,Kepulauan Riau,PT Nindya Karya,Ready-Mix / Precast,OPC Type I,Curah (Bulk),2559,2637,1245642,Tepat Waktu
+390,10/5/2026,Bengkulu,PT Brantas Abipraya,Ready-Mix / Precast,OPC Type II,Big Bag 1 Ton,5187,5189,1180283,Terlambat
+391,3/15/2026,Sumatera Selatan,PT Hutama Karya,Gedung Komersial,OPC Type I,Zak 50 Kg,3442,3579,1274801,Tepat Waktu
+392,1/9/2026,Sumatera Barat,PT Adhi Karya,Infrastruktur Jalan,OPC Type II,Curah (Bulk),3199,3017,1147382,Terlambat
+393,1/24/2026,Bengkulu,PT Hutama Karya,Kawasan Industri,PCC,Big Bag 1 Ton,4935,4647,1188252,Terlambat
+394,1/27/2026,Kepulauan Riau,PT Jaya Konstruksi,Kawasan Industri,OPC Type II,Curah (Bulk),5698,5385,1151336,Terlambat
+395,8/30/2026,Bengkulu,PT Adhi Karya,Gedung Komersial,OPC Type I,Zak 50 Kg,5835,5849,1242166,Tepat Waktu
+396,10/25/2026,Sumatera Utara,PT Waskita Karya,Kawasan Industri,OPC Type V,Curah (Bulk),5981,6238,1295448,Tepat Waktu
+397,5/20/2026,Sumatera Barat,PT Wijaya Karya,Bendungan & Irigasi,OPC Type V,Zak 50 Kg,5775,5516,1266725,Tepat Waktu
+398,7/4/2026,Riau,PT Jaya Konstruksi,Gedung Komersial,OPC Type V,Big Bag 1 Ton,5495,5409,1187810,Tepat Waktu
+399,4/24/2026,Sumatera Barat,PT Waskita Karya,Bendungan & Irigasi,PCC,Curah (Bulk),2775,2811,1291085,Tepat Waktu
+400,7/17/2026,Kepulauan Riau,PT Hutama Karya,Ready-Mix / Precast,OPC Type II,Big Bag 1 Ton,1574,1645,1174784,Tepat Waktu
+401,8/18/2026,Sumatera Selatan,PT Hutama Karya,Ready-Mix / Precast,OPC Type V,Big Bag 1 Ton,2224,2371,1231865,Tepat Waktu
+402,1/19/2026,Sumatera Utara,PT Brantas Abipraya,Gedung Komersial,OPC Type I,Big Bag 1 Ton,5827,5395,1190682,Tepat Waktu
+403,10/30/2026,Jambi,PT Jaya Konstruksi,Kawasan Industri,OPC Type II,Big Bag 1 Ton,2681,2416,1295750,Tepat Waktu
+404,5/19/2026,Sumatera Selatan,PT Adhi Karya,Kawasan Industri,OPC Type I,Big Bag 1 Ton,2056,2111,1140075,Tepat Waktu
+405,6/17/2026,Jambi,PT Jaya Konstruksi,Infrastruktur Jembatan,OPC Type II,Big Bag 1 Ton,2311,2217,1154974,Tepat Waktu
+406,10/15/2026,Jambi,PT Adhi Karya,Gedung Komersial,OPC Type I,Zak 50 Kg,2522,2620,1220102,Tepat Waktu
+407,8/2/2026,Bengkulu,PT Wijaya Karya,Infrastruktur Jembatan,OPC Type V,Big Bag 1 Ton,5662,5935,1192910,Tepat Waktu
+408,12/11/2025,Sumatera Barat,PT Waskita Karya,Pelabuhan & Dermaga,PCC,Zak 50 Kg,1676,1710,1258223,Tepat Waktu
+409,10/22/2026,Kepulauan Riau,PT Waskita Karya,Kawasan Industri,OPC Type I,Curah (Bulk),4077,3749,1152667,Terlambat
+410,7/15/2026,Riau,PT Waskita Karya,Pelabuhan & Dermaga,OPC Type I,Big Bag 1 Ton,2518,2540,1293664,Terlambat
+411,6/13/2026,Sumatera Barat,PT Jaya Konstruksi,Gedung Komersial,PCC,Curah (Bulk),1043,1022,1297496,Tepat Waktu
+412,3/16/2026,Riau,PT Nindya Karya,Kawasan Industri,OPC Type V,Curah (Bulk),4701,4549,1208312,Terlambat
+413,6/18/2026,Sumatera Selatan,PT Nindya Karya,Kawasan Industri,OPC Type I,Big Bag 1 Ton,4526,4880,1276896,Tepat Waktu
+414,6/30/2026,Jambi,PT Nindya Karya,Infrastruktur Jalan,OPC Type II,Curah (Bulk),4012,3629,1237275,Tepat Waktu
+415,11/25/2026,Riau,PT Jaya Konstruksi,Pelabuhan & Dermaga,PCC,Curah (Bulk),2565,2625,1169559,Terlambat
+416,11/2/2026,Sumatera Selatan,PT Wijaya Karya,Infrastruktur Jalan,OPC Type I,Curah (Bulk),2341,2471,1149598,Terlambat
+417,10/6/2026,Kepulauan Riau,PT Wijaya Karya,Bendungan & Irigasi,OPC Type I,Big Bag 1 Ton,1769,1745,1263671,Tepat Waktu
+418,2/15/2026,Bengkulu,PT Adhi Karya,Pelabuhan & Dermaga,OPC Type V,Curah (Bulk),4704,5071,1182548,Terlambat
+419,10/25/2026,Jambi,PT Wijaya Karya,Kawasan Industri,OPC Type I,Curah (Bulk),4540,4530,1170937,Terlambat
+420,2/22/2026,Sumatera Utara,PT Brantas Abipraya,Gedung Komersial,OPC Type V,Curah (Bulk),4682,4771,1292180,Tepat Waktu
+421,1/14/2026,Sumatera Utara,PT Pembangunan Perumahan,Ready-Mix / Precast,OPC Type I,Curah (Bulk),1946,2138,1259514,Tepat Waktu
+422,2/20/2026,Sumatera Utara,PT Nindya Karya,Bendungan & Irigasi,OPC Type V,Zak 50 Kg,1802,1637,1178733,Tepat Waktu
+423,4/10/2026,Sumatera Barat,PT Brantas Abipraya,Infrastruktur Jalan,OPC Type V,Zak 50 Kg,1270,1371,1241864,Tepat Waktu
+424,3/7/2026,Riau,PT Brantas Abipraya,Bendungan & Irigasi,OPC Type II,Curah (Bulk),5916,6059,1139567,Tepat Waktu
+425,4/4/2026,Sumatera Utara,PT Nindya Karya,Bendungan & Irigasi,OPC Type I,Big Bag 1 Ton,4611,4302,1244012,Tepat Waktu
+426,12/25/2025,Bengkulu,PT Nindya Karya,Ready-Mix / Precast,OPC Type V,Curah (Bulk),4570,5024,1259313,Tepat Waktu
+427,10/7/2026,Jambi,PT Hutama Karya,Bendungan & Irigasi,PCC,Big Bag 1 Ton,3420,3378,1185117,Tepat Waktu
+428,8/14/2026,Riau,PT Adhi Karya,Infrastruktur Jalan,PCC,Curah (Bulk),2381,2025,1272097,Tepat Waktu
+429,7/22/2026,Sumatera Selatan,PT Nindya Karya,Infrastruktur Jalan,OPC Type V,Curah (Bulk),3272,2818,1172550,Tepat Waktu
+430,12/28/2025,Kepulauan Riau,PT Pembangunan Perumahan,Kawasan Industri,PCC,Big Bag 1 Ton,4427,4723,1259994,Tepat Waktu
+431,4/20/2026,Sumatera Utara,PT Nindya Karya,Ready-Mix / Precast,OPC Type II,Zak 50 Kg,4197,4181,1139801,Tepat Waktu
+432,9/5/2026,Sumatera Barat,PT Brantas Abipraya,Ready-Mix / Precast,OPC Type I,Big Bag 1 Ton,2819,3050,1199699,Tepat Waktu
+433,4/6/2026,Sumatera Barat,PT Brantas Abipraya,Bendungan & Irigasi,OPC Type I,Curah (Bulk),5807,6035,1216305,Tepat Waktu
+434,6/27/2026,Riau,PT Jaya Konstruksi,Pelabuhan & Dermaga,OPC Type I,Curah (Bulk),1306,1407,1229034,Tepat Waktu
+435,10/11/2026,Sumatera Barat,PT Pembangunan Perumahan,Kawasan Industri,OPC Type II,Curah (Bulk),3368,3457,1272146,Tepat Waktu
+436,5/17/2026,Bengkulu,PT Nindya Karya,Infrastruktur Jembatan,PCC,Big Bag 1 Ton,4180,4518,1189314,Tepat Waktu
+437,6/19/2026,Sumatera Barat,PT Nindya Karya,Gedung Komersial,OPC Type V,Zak 50 Kg,4477,4097,1131966,Tepat Waktu
+438,9/3/2026,Sumatera Selatan,PT Adhi Karya,Ready-Mix / Precast,OPC Type V,Zak 50 Kg,3516,3138,1145437,Terlambat
+439,11/17/2026,Jambi,PT Pembangunan Perumahan,Ready-Mix / Precast,OPC Type V,Curah (Bulk),1341,1360,1277479,Terlambat
+440,9/2/2026,Kepulauan Riau,PT Brantas Abipraya,Ready-Mix / Precast,OPC Type V,Big Bag 1 Ton,2792,2375,1199250,Tepat Waktu
+441,12/27/2025,Riau,PT Hutama Karya,Ready-Mix / Precast,OPC Type II,Zak 50 Kg,1576,1433,1280029,Tepat Waktu
+442,7/5/2026,Riau,PT Jaya Konstruksi,Kawasan Industri,OPC Type I,Big Bag 1 Ton,3380,3228,1258836,Tepat Waktu
+443,10/6/2026,Kepulauan Riau,PT Nindya Karya,Kawasan Industri,OPC Type II,Curah (Bulk),3284,3017,1282362,Tepat Waktu
+444,6/20/2026,Sumatera Barat,PT Brantas Abipraya,Infrastruktur Jalan,OPC Type I,Big Bag 1 Ton,1162,1019,1161847,Tepat Waktu
+445,11/11/2026,Jambi,PT Waskita Karya,Gedung Komersial,OPC Type V,Curah (Bulk),3120,2895,1221522,Tepat Waktu
+446,10/4/2026,Sumatera Barat,PT Nindya Karya,Infrastruktur Jembatan,OPC Type I,Curah (Bulk),1546,1599,1149184,Terlambat
+447,4/20/2026,Sumatera Barat,PT Jaya Konstruksi,Kawasan Industri,PCC,Zak 50 Kg,3076,2632,1277521,Terlambat
+448,10/21/2026,Sumatera Barat,PT Adhi Karya,Bendungan & Irigasi,OPC Type I,Big Bag 1 Ton,2294,2182,1141481,Tepat Waktu
+449,6/13/2026,Kepulauan Riau,PT Hutama Karya,Kawasan Industri,OPC Type I,Zak 50 Kg,1746,1872,1158375,Tepat Waktu
+450,10/27/2026,Kepulauan Riau,PT Jaya Konstruksi,Infrastruktur Jembatan,PCC,Curah (Bulk),3104,3091,1210374,Tepat Waktu
+451,1/4/2026,Jambi,PT Pembangunan Perumahan,Infrastruktur Jembatan,PCC,Curah (Bulk),2033,2116,1206017,Tepat Waktu
+452,10/29/2026,Bengkulu,PT Nindya Karya,Kawasan Industri,OPC Type I,Zak 50 Kg,2531,2622,1165172,Tepat Waktu
+453,3/16/2026,Sumatera Selatan,PT Wijaya Karya,Bendungan & Irigasi,OPC Type II,Big Bag 1 Ton,3930,4036,1266167,Tepat Waktu
+454,3/14/2026,Riau,PT Nindya Karya,Bendungan & Irigasi,OPC Type II,Curah (Bulk),1076,1128,1161103,Tepat Waktu
+455,3/20/2026,Bengkulu,PT Brantas Abipraya,Pelabuhan & Dermaga,OPC Type V,Zak 50 Kg,3529,3492,1268137,Tepat Waktu
+456,11/2/2026,Sumatera Selatan,PT Jaya Konstruksi,Ready-Mix / Precast,OPC Type II,Zak 50 Kg,5645,5870,1248476,Terlambat
+457,11/17/2026,Sumatera Selatan,PT Nindya Karya,Ready-Mix / Precast,OPC Type I,Zak 50 Kg,2096,1932,1147115,Tepat Waktu
+458,5/19/2026,Bengkulu,PT Adhi Karya,Pelabuhan & Dermaga,OPC Type I,Curah (Bulk),5820,6356,1237371,Tepat Waktu
+459,1/15/2026,Riau,PT Brantas Abipraya,Bendungan & Irigasi,PCC,Zak 50 Kg,1488,1572,1192648,Tepat Waktu
+460,7/24/2026,Bengkulu,PT Wijaya Karya,Infrastruktur Jalan,OPC Type V,Curah (Bulk),3889,4134,1232975,Tepat Waktu
+461,3/8/2026,Sumatera Barat,PT Adhi Karya,Gedung Komersial,PCC,Curah (Bulk),2884,3036,1166875,Tepat Waktu
+462,11/19/2026,Jambi,PT Adhi Karya,Ready-Mix / Precast,PCC,Big Bag 1 Ton,3021,3241,1140609,Tepat Waktu
+463,11/9/2026,Bengkulu,PT Adhi Karya,Pelabuhan & Dermaga,OPC Type II,Zak 50 Kg,1839,1933,1160301,Terlambat
+464,3/14/2026,Sumatera Barat,PT Hutama Karya,Infrastruktur Jalan,OPC Type I,Big Bag 1 Ton,2202,2011,1141542,Terlambat
+465,2/28/2026,Sumatera Selatan,PT Hutama Karya,Infrastruktur Jembatan,OPC Type II,Zak 50 Kg,1538,1479,1264884,Tepat Waktu
+466,5/31/2026,Bengkulu,PT Waskita Karya,Infrastruktur Jalan,PCC,Curah (Bulk),1122,960,1237393,Terlambat
+467,2/12/2026,Sumatera Selatan,PT Wijaya Karya,Kawasan Industri,OPC Type V,Curah (Bulk),4200,3771,1235775,Terlambat
+468,3/20/2026,Sumatera Utara,PT Adhi Karya,Infrastruktur Jembatan,OPC Type II,Big Bag 1 Ton,5211,5116,1282021,Tepat Waktu
+469,12/31/2025,Kepulauan Riau,PT Jaya Konstruksi,Infrastruktur Jalan,OPC Type V,Curah (Bulk),4102,3597,1262740,Terlambat
+470,1/16/2026,Kepulauan Riau,PT Adhi Karya,Bendungan & Irigasi,OPC Type II,Curah (Bulk),1992,1932,1149886,Tepat Waktu
+471,4/20/2026,Kepulauan Riau,PT Hutama Karya,Infrastruktur Jembatan,OPC Type II,Zak 50 Kg,1916,1963,1260747,Tepat Waktu
+472,1/11/2026,Sumatera Selatan,PT Waskita Karya,Pelabuhan & Dermaga,PCC,Big Bag 1 Ton,4761,4861,1200844,Tepat Waktu
+473,9/1/2026,Sumatera Utara,PT Jaya Konstruksi,Pelabuhan & Dermaga,OPC Type II,Curah (Bulk),5498,5321,1221231,Tepat Waktu
+474,9/25/2026,Sumatera Utara,PT Wijaya Karya,Pelabuhan & Dermaga,OPC Type II,Big Bag 1 Ton,2438,2623,1197319,Tepat Waktu
+475,2/13/2026,Bengkulu,PT Nindya Karya,Kawasan Industri,PCC,Big Bag 1 Ton,5716,5948,1175092,Tepat Waktu
+476,12/21/2025,Kepulauan Riau,PT Pembangunan Perumahan,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,1535,1603,1198514,Tepat Waktu
+477,2/24/2026,Jambi,PT Nindya Karya,Gedung Komersial,PCC,Zak 50 Kg,5445,5960,1288093,Tepat Waktu
+478,6/6/2026,Sumatera Utara,PT Hutama Karya,Infrastruktur Jembatan,PCC,Zak 50 Kg,1320,1282,1211437,Tepat Waktu
+479,12/24/2025,Sumatera Selatan,PT Nindya Karya,Pelabuhan & Dermaga,OPC Type V,Curah (Bulk),4241,3615,1131328,Tepat Waktu
+480,2/24/2026,Sumatera Utara,PT Nindya Karya,Ready-Mix / Precast,OPC Type I,Zak 50 Kg,2227,2232,1198146,Tepat Waktu
+481,3/10/2026,Riau,PT Hutama Karya,Ready-Mix / Precast,OPC Type II,Curah (Bulk),4895,4173,1198975,Tepat Waktu
+482,4/1/2026,Bengkulu,PT Nindya Karya,Infrastruktur Jembatan,OPC Type V,Curah (Bulk),2820,2851,1277247,Tepat Waktu
+483,1/2/2026,Sumatera Selatan,PT Nindya Karya,Pelabuhan & Dermaga,OPC Type V,Big Bag 1 Ton,1236,1109,1238392,Tepat Waktu
+484,8/27/2026,Sumatera Utara,PT Waskita Karya,Pelabuhan & Dermaga,OPC Type I,Big Bag 1 Ton,4987,5004,1195053,Tepat Waktu
+485,5/29/2026,Sumatera Selatan,PT Jaya Konstruksi,Ready-Mix / Precast,PCC,Zak 50 Kg,1083,1061,1193755,Tepat Waktu
+486,1/16/2026,Sumatera Barat,PT Hutama Karya,Infrastruktur Jembatan,PCC,Zak 50 Kg,2637,2713,1138295,Tepat Waktu
+487,1/31/2026,Sumatera Barat,PT Adhi Karya,Bendungan & Irigasi,OPC Type I,Zak 50 Kg,2316,2485,1266219,Tepat Waktu
+488,10/21/2026,Jambi,PT Waskita Karya,Infrastruktur Jembatan,OPC Type I,Curah (Bulk),4216,3871,1247458,Tepat Waktu
+489,4/11/2026,Bengkulu,PT Adhi Karya,Kawasan Industri,OPC Type I,Big Bag 1 Ton,3440,3546,1243693,Tepat Waktu
+490,12/24/2025,Bengkulu,PT Wijaya Karya,Infrastruktur Jalan,OPC Type V,Big Bag 1 Ton,3531,3366,1262718,Terlambat
+491,10/8/2026,Bengkulu,PT Pembangunan Perumahan,Infrastruktur Jalan,OPC Type II,Big Bag 1 Ton,5372,5490,1245655,Tepat Waktu
+492,7/1/2026,Bengkulu,PT Jaya Konstruksi,Bendungan & Irigasi,PCC,Zak 50 Kg,3921,4167,1166987,Tepat Waktu
+493,3/28/2026,Riau,PT Adhi Karya,Kawasan Industri,PCC,Big Bag 1 Ton,2642,2821,1227555,Tepat Waktu
+494,4/4/2026,Bengkulu,PT Pembangunan Perumahan,Gedung Komersial,OPC Type II,Big Bag 1 Ton,1632,1551,1255273,Tepat Waktu
+495,5/17/2026,Kepulauan Riau,PT Pembangunan Perumahan,Bendungan & Irigasi,OPC Type V,Curah (Bulk),2222,2173,1183569,Tepat Waktu
+496,7/6/2026,Riau,PT Pembangunan Perumahan,Pelabuhan & Dermaga,OPC Type I,Curah (Bulk),5175,4872,1294227,Tepat Waktu
+497,11/16/2026,Jambi,PT Nindya Karya,Infrastruktur Jalan,PCC,Big Bag 1 Ton,2295,2004,1202369,Tepat Waktu
+498,2/12/2026,Bengkulu,PT Wijaya Karya,Gedung Komersial,OPC Type I,Zak 50 Kg,2729,2327,1281049,Tepat Waktu
+499,7/27/2026,Sumatera Barat,PT Brantas Abipraya,Pelabuhan & Dermaga,PCC,Curah (Bulk),5950,5853,1154618,Tepat Waktu
+500,2/8/2026,Bengkulu,PT Hutama Karya,Pelabuhan & Dermaga,PCC,Curah (Bulk),5298,5344,1255179,Tepat Waktu
+501,4/18/2026,Sumatera Selatan,PT Wijaya Karya,Ready-Mix / Precast,OPC Type II,Big Bag 1 Ton,5941,6102,1172796,Tepat Waktu
+502,4/21/2026,Bengkulu,PT Nindya Karya,Kawasan Industri,OPC Type V,Zak 50 Kg,1928,1747,1234460,Tepat Waktu
+503,10/11/2026,Riau,PT Jaya Konstruksi,Infrastruktur Jalan,OPC Type I,Curah (Bulk),2863,2757,1298665,Terlambat
+504,2/5/2026,Riau,PT Waskita Karya,Gedung Komersial,OPC Type V,Zak 50 Kg,3594,3506,1134919,Terlambat
+505,11/16/2026,Sumatera Barat,PT Jaya Konstruksi,Infrastruktur Jembatan,OPC Type II,Big Bag 1 Ton,3754,3488,1228991,Tepat Waktu
+506,1/21/2026,Sumatera Barat,PT Hutama Karya,Bendungan & Irigasi,OPC Type II,Big Bag 1 Ton,3850,4229,1230410,Terlambat
+507,11/3/2026,Kepulauan Riau,PT Brantas Abipraya,Pelabuhan & Dermaga,OPC Type I,Zak 50 Kg,1831,1934,1164715,Tepat Waktu
+508,10/6/2026,Sumatera Utara,PT Nindya Karya,Gedung Komersial,PCC,Big Bag 1 Ton,2863,2535,1233768,Tepat Waktu
+509,12/7/2025,Sumatera Selatan,PT Hutama Karya,Pelabuhan & Dermaga,OPC Type II,Curah (Bulk),5949,5531,1140520,Tepat Waktu
+510,12/27/2025,Bengkulu,PT Wijaya Karya,Ready-Mix / Precast,OPC Type V,Curah (Bulk),5439,5803,1142130,Tepat Waktu
+511,6/26/2026,Sumatera Utara,PT Waskita Karya,Ready-Mix / Precast,OPC Type I,Curah (Bulk),2588,2331,1183559,Tepat Waktu
+512,8/12/2026,Bengkulu,PT Waskita Karya,Infrastruktur Jembatan,OPC Type I,Zak 50 Kg,2850,3028,1189716,Tepat Waktu
+513,10/6/2026,Sumatera Barat,PT Brantas Abipraya,Pelabuhan & Dermaga,PCC,Zak 50 Kg,1465,1434,1202680,Tepat Waktu
+514,3/17/2026,Sumatera Selatan,PT Waskita Karya,Infrastruktur Jembatan,OPC Type II,Zak 50 Kg,4155,3816,1255256,Tepat Waktu
+515,11/1/2026,Sumatera Barat,PT Brantas Abipraya,Pelabuhan & Dermaga,OPC Type V,Zak 50 Kg,5457,4919,1265275,Terlambat
+516,7/4/2026,Sumatera Utara,PT Pembangunan Perumahan,Infrastruktur Jembatan,OPC Type II,Zak 50 Kg,5411,4860,1191997,Tepat Waktu
+517,6/10/2026,Riau,PT Hutama Karya,Infrastruktur Jembatan,OPC Type V,Curah (Bulk),3360,3522,1209213,Tepat Waktu
+518,9/26/2026,Kepulauan Riau,PT Jaya Konstruksi,Kawasan Industri,OPC Type I,Zak 50 Kg,2316,2100,1180341,Tepat Waktu
+519,1/23/2026,Jambi,PT Brantas Abipraya,Bendungan & Irigasi,OPC Type V,Curah (Bulk),3389,3415,1258580,Terlambat
+520,8/16/2026,Riau,PT Wijaya Karya,Gedung Komersial,PCC,Curah (Bulk),5725,5426,1275742,Tepat Waktu
+521,11/30/2026,Sumatera Selatan,PT Waskita Karya,Bendungan & Irigasi,OPC Type II,Zak 50 Kg,1528,1313,1139028,Tepat Waktu
+522,6/20/2026,Sumatera Selatan,PT Nindya Karya,Bendungan & Irigasi,OPC Type II,Zak 50 Kg,5953,5416,1254206,Tepat Waktu
+523,12/26/2025,Sumatera Selatan,PT Wijaya Karya,Kawasan Industri,PCC,Zak 50 Kg,5617,5987,1156011,Tepat Waktu
+524,7/7/2026,Jambi,PT Brantas Abipraya,Ready-Mix / Precast,OPC Type II,Zak 50 Kg,3110,2691,1157313,Tepat Waktu
+525,11/16/2026,Jambi,PT Pembangunan Perumahan,Gedung Komersial,OPC Type V,Big Bag 1 Ton,1548,1577,1261217,Terlambat
+526,8/20/2026,Bengkulu,PT Waskita Karya,Gedung Komersial,OPC Type I,Zak 50 Kg,2961,2620,1283442,Tepat Waktu
+527,5/13/2026,Jambi,PT Jaya Konstruksi,Infrastruktur Jalan,OPC Type V,Zak 50 Kg,5528,6012,1191021,Tepat Waktu
+528,6/17/2026,Sumatera Selatan,PT Adhi Karya,Bendungan & Irigasi,OPC Type I,Zak 50 Kg,5505,4964,1224176,Terlambat
+529,4/15/2026,Bengkulu,PT Adhi Karya,Infrastruktur Jalan,PCC,Zak 50 Kg,2927,3036,1285891,Tepat Waktu
+530,9/9/2026,Bengkulu,PT Nindya Karya,Gedung Komersial,OPC Type I,Zak 50 Kg,2372,2480,1155667,Tepat Waktu
+531,8/21/2026,Jambi,PT Waskita Karya,Gedung Komersial,PCC,Curah (Bulk),4061,3605,1277325,Tepat Waktu
+532,7/15/2026,Jambi,PT Jaya Konstruksi,Infrastruktur Jembatan,OPC Type V,Curah (Bulk),4008,4048,1236379,Tepat Waktu
+533,5/10/2026,Jambi,PT Nindya Karya,Infrastruktur Jalan,OPC Type II,Curah (Bulk),2014,2201,1146489,Tepat Waktu
+534,2/9/2026,Jambi,PT Nindya Karya,Infrastruktur Jembatan,OPC Type II,Curah (Bulk),5579,5297,1132109,Terlambat
+535,12/21/2025,Kepulauan Riau,PT Adhi Karya,Gedung Komersial,OPC Type V,Zak 50 Kg,1108,947,1290317,Tepat Waktu
+536,11/11/2026,Riau,PT Waskita Karya,Infrastruktur Jalan,OPC Type I,Big Bag 1 Ton,3127,2765,1290866,Tepat Waktu
+537,10/1/2026,Kepulauan Riau,PT Brantas Abipraya,Ready-Mix / Precast,PCC,Big Bag 1 Ton,1478,1329,1233977,Tepat Waktu
+538,5/27/2026,Sumatera Selatan,PT Nindya Karya,Bendungan & Irigasi,OPC Type I,Big Bag 1 Ton,2250,2216,1271435,Tepat Waktu
+539,4/15/2026,Sumatera Barat,PT Pembangunan Perumahan,Pelabuhan & Dermaga,PCC,Zak 50 Kg,4039,3749,1281871,Tepat Waktu
+540,3/27/2026,Kepulauan Riau,PT Brantas Abipraya,Infrastruktur Jembatan,PCC,Big Bag 1 Ton,1683,1725,1177328,Tepat Waktu
+541,2/25/2026,Sumatera Utara,PT Brantas Abipraya,Bendungan & Irigasi,OPC Type I,Big Bag 1 Ton,1702,1804,1191783,Tepat Waktu
+542,8/3/2026,Riau,PT Adhi Karya,Pelabuhan & Dermaga,PCC,Zak 50 Kg,3954,4325,1145531,Tepat Waktu
+543,4/21/2026,Sumatera Selatan,PT Wijaya Karya,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,2412,2338,1245063,Tepat Waktu
+544,7/5/2026,Sumatera Selatan,PT Wijaya Karya,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,5355,5329,1224770,Tepat Waktu
+545,4/5/2026,Sumatera Utara,PT Waskita Karya,Ready-Mix / Precast,PCC,Big Bag 1 Ton,2239,2195,1133487,Tepat Waktu
+546,1/20/2026,Kepulauan Riau,PT Wijaya Karya,Pelabuhan & Dermaga,OPC Type II,Curah (Bulk),4163,3814,1151551,Terlambat
+547,7/5/2026,Sumatera Barat,PT Waskita Karya,Ready-Mix / Precast,OPC Type V,Zak 50 Kg,4432,4632,1131080,Terlambat
+548,1/29/2026,Jambi,PT Waskita Karya,Kawasan Industri,OPC Type V,Curah (Bulk),5634,5451,1139967,Tepat Waktu
+549,9/23/2026,Bengkulu,PT Waskita Karya,Ready-Mix / Precast,OPC Type II,Big Bag 1 Ton,3671,3258,1295393,Tepat Waktu
+550,11/19/2026,Sumatera Utara,PT Pembangunan Perumahan,Ready-Mix / Precast,OPC Type V,Big Bag 1 Ton,3233,3544,1173865,Tepat Waktu
+551,7/5/2026,Sumatera Selatan,PT Hutama Karya,Infrastruktur Jalan,PCC,Curah (Bulk),2293,2267,1256314,Terlambat
+552,9/18/2026,Riau,PT Nindya Karya,Pelabuhan & Dermaga,OPC Type V,Zak 50 Kg,3674,3733,1204573,Tepat Waktu
+553,8/24/2026,Sumatera Barat,PT Hutama Karya,Ready-Mix / Precast,OPC Type II,Big Bag 1 Ton,2801,2531,1284021,Tepat Waktu
+554,11/26/2026,Sumatera Utara,PT Wijaya Karya,Bendungan & Irigasi,OPC Type II,Curah (Bulk),3529,3342,1216052,Tepat Waktu
+555,12/24/2025,Sumatera Barat,PT Nindya Karya,Infrastruktur Jembatan,OPC Type I,Curah (Bulk),4696,4475,1226045,Terlambat
+556,7/23/2026,Sumatera Utara,PT Wijaya Karya,Ready-Mix / Precast,OPC Type I,Zak 50 Kg,2877,2857,1293160,Tepat Waktu
+557,1/6/2026,Kepulauan Riau,PT Brantas Abipraya,Bendungan & Irigasi,PCC,Curah (Bulk),1432,1478,1291005,Tepat Waktu
+558,11/8/2026,Sumatera Selatan,PT Jaya Konstruksi,Gedung Komersial,OPC Type V,Big Bag 1 Ton,2977,2996,1170158,Terlambat
+559,6/1/2026,Jambi,PT Nindya Karya,Infrastruktur Jembatan,OPC Type II,Zak 50 Kg,1712,1515,1267568,Terlambat
+560,6/29/2026,Bengkulu,PT Brantas Abipraya,Ready-Mix / Precast,OPC Type V,Curah (Bulk),3168,3159,1200272,Terlambat
+561,2/16/2026,Jambi,PT Jaya Konstruksi,Infrastruktur Jembatan,PCC,Big Bag 1 Ton,4761,4817,1219008,Tepat Waktu
+562,1/12/2026,Sumatera Selatan,PT Hutama Karya,Gedung Komersial,OPC Type II,Zak 50 Kg,1705,1862,1230146,Tepat Waktu
+563,5/31/2026,Sumatera Barat,PT Nindya Karya,Kawasan Industri,OPC Type II,Curah (Bulk),3617,3462,1134193,Terlambat
+564,12/12/2025,Jambi,PT Hutama Karya,Pelabuhan & Dermaga,OPC Type I,Curah (Bulk),4454,4755,1287661,Tepat Waktu
+565,4/27/2026,Jambi,PT Waskita Karya,Gedung Komersial,OPC Type I,Big Bag 1 Ton,3831,4132,1264063,Terlambat
+566,8/17/2026,Sumatera Barat,PT Adhi Karya,Ready-Mix / Precast,OPC Type II,Big Bag 1 Ton,5426,4679,1139013,Terlambat
+567,2/21/2026,Jambi,PT Waskita Karya,Bendungan & Irigasi,OPC Type II,Curah (Bulk),3267,2933,1270593,Tepat Waktu
+568,1/4/2026,Sumatera Barat,PT Hutama Karya,Infrastruktur Jembatan,OPC Type I,Big Bag 1 Ton,1469,1501,1275413,Terlambat
+569,7/6/2026,Sumatera Barat,PT Jaya Konstruksi,Bendungan & Irigasi,OPC Type I,Zak 50 Kg,5000,4367,1135381,Tepat Waktu
+570,7/17/2026,Sumatera Barat,PT Jaya Konstruksi,Pelabuhan & Dermaga,PCC,Curah (Bulk),3371,3046,1173232,Tepat Waktu
+571,1/19/2026,Sumatera Utara,PT Nindya Karya,Bendungan & Irigasi,OPC Type I,Big Bag 1 Ton,3202,2739,1197481,Tepat Waktu
+572,5/17/2026,Bengkulu,PT Wijaya Karya,Pelabuhan & Dermaga,OPC Type V,Curah (Bulk),1284,1323,1292827,Tepat Waktu
+573,5/17/2026,Sumatera Selatan,PT Wijaya Karya,Infrastruktur Jembatan,OPC Type II,Zak 50 Kg,1151,1018,1169174,Terlambat
+574,4/17/2026,Kepulauan Riau,PT Adhi Karya,Kawasan Industri,OPC Type II,Zak 50 Kg,4201,3830,1288890,Terlambat
+575,5/26/2026,Riau,PT Wijaya Karya,Bendungan & Irigasi,OPC Type II,Curah (Bulk),4179,4310,1253200,Tepat Waktu
+576,12/8/2025,Riau,PT Pembangunan Perumahan,Infrastruktur Jalan,OPC Type II,Zak 50 Kg,2965,2646,1155176,Tepat Waktu
+577,7/19/2026,Kepulauan Riau,PT Waskita Karya,Ready-Mix / Precast,OPC Type II,Curah (Bulk),1079,1017,1218558,Tepat Waktu
+578,2/27/2026,Riau,PT Wijaya Karya,Infrastruktur Jalan,PCC,Zak 50 Kg,2277,1951,1213688,Tepat Waktu
+579,2/6/2026,Sumatera Utara,PT Jaya Konstruksi,Kawasan Industri,PCC,Zak 50 Kg,3770,3819,1279385,Terlambat
+580,7/4/2026,Kepulauan Riau,PT Adhi Karya,Bendungan & Irigasi,OPC Type V,Zak 50 Kg,5786,5213,1280916,Tepat Waktu
+581,5/18/2026,Sumatera Utara,PT Adhi Karya,Infrastruktur Jembatan,OPC Type I,Zak 50 Kg,1412,1497,1280249,Tepat Waktu
+582,2/4/2026,Bengkulu,PT Pembangunan Perumahan,Kawasan Industri,OPC Type I,Zak 50 Kg,2880,2545,1202623,Tepat Waktu
+583,9/20/2026,Sumatera Barat,PT Adhi Karya,Gedung Komersial,OPC Type V,Zak 50 Kg,2064,2033,1139373,Tepat Waktu
+584,2/9/2026,Riau,PT Jaya Konstruksi,Kawasan Industri,OPC Type II,Big Bag 1 Ton,4894,4270,1135671,Tepat Waktu
+585,9/1/2026,Sumatera Barat,PT Jaya Konstruksi,Ready-Mix / Precast,OPC Type II,Curah (Bulk),2708,2937,1273921,Tepat Waktu
+586,1/31/2026,Riau,PT Brantas Abipraya,Bendungan & Irigasi,OPC Type II,Big Bag 1 Ton,1371,1500,1171023,Tepat Waktu
+587,4/22/2026,Jambi,PT Nindya Karya,Gedung Komersial,OPC Type V,Curah (Bulk),3051,2945,1279339,Terlambat
+588,10/10/2026,Sumatera Utara,PT Wijaya Karya,Ready-Mix / Precast,OPC Type I,Zak 50 Kg,1973,2117,1267464,Tepat Waktu
+589,3/3/2026,Sumatera Selatan,PT Adhi Karya,Gedung Komersial,OPC Type V,Big Bag 1 Ton,5250,4874,1187757,Tepat Waktu
+590,6/20/2026,Kepulauan Riau,PT Brantas Abipraya,Ready-Mix / Precast,OPC Type I,Zak 50 Kg,5253,5700,1279754,Tepat Waktu
+591,8/1/2026,Jambi,PT Nindya Karya,Infrastruktur Jalan,PCC,Zak 50 Kg,1669,1805,1145961,Terlambat
+592,3/15/2026,Riau,PT Adhi Karya,Infrastruktur Jalan,OPC Type I,Curah (Bulk),1883,2064,1196144,Tepat Waktu
+593,7/18/2026,Kepulauan Riau,PT Brantas Abipraya,Infrastruktur Jembatan,OPC Type I,Curah (Bulk),3200,2966,1291446,Terlambat
+594,4/20/2026,Sumatera Selatan,PT Waskita Karya,Bendungan & Irigasi,OPC Type I,Curah (Bulk),1273,1237,1152170,Tepat Waktu
+595,11/14/2026,Kepulauan Riau,PT Brantas Abipraya,Infrastruktur Jalan,PCC,Zak 50 Kg,5698,5914,1186010,Tepat Waktu
+596,5/20/2026,Bengkulu,PT Brantas Abipraya,Kawasan Industri,OPC Type I,Big Bag 1 Ton,3022,3030,1240837,Tepat Waktu
+597,3/18/2026,Bengkulu,PT Pembangunan Perumahan,Kawasan Industri,OPC Type V,Big Bag 1 Ton,4053,3849,1164336,Tepat Waktu
+598,3/17/2026,Bengkulu,PT Wijaya Karya,Bendungan & Irigasi,OPC Type II,Zak 50 Kg,2636,2304,1242016,Tepat Waktu
+599,7/8/2026,Jambi,PT Hutama Karya,Bendungan & Irigasi,OPC Type II,Big Bag 1 Ton,5906,5885,1188306,Tepat Waktu
+600,12/20/2025,Sumatera Selatan,PT Waskita Karya,Bendungan & Irigasi,OPC Type I,Zak 50 Kg,4293,3847,1182942,Tepat Waktu
+601,8/26/2026,Jambi,PT Adhi Karya,Infrastruktur Jalan,PCC,Curah (Bulk),2800,2968,1218577,Tepat Waktu
+602,8/25/2026,Sumatera Barat,PT Wijaya Karya,Infrastruktur Jalan,OPC Type I,Zak 50 Kg,4915,4865,1291320,Tepat Waktu
+603,1/25/2026,Bengkulu,PT Nindya Karya,Ready-Mix / Precast,PCC,Curah (Bulk),1900,1688,1152882,Tepat Waktu
+604,4/15/2026,Sumatera Selatan,PT Jaya Konstruksi,Infrastruktur Jalan,OPC Type V,Zak 50 Kg,5950,5386,1226557,Tepat Waktu
+605,4/26/2026,Sumatera Utara,PT Hutama Karya,Kawasan Industri,OPC Type V,Curah (Bulk),4586,4255,1192232,Tepat Waktu
+606,9/20/2026,Sumatera Barat,PT Brantas Abipraya,Infrastruktur Jembatan,OPC Type V,Curah (Bulk),5534,4706,1152418,Tepat Waktu
+607,7/5/2026,Sumatera Barat,PT Nindya Karya,Bendungan & Irigasi,OPC Type V,Curah (Bulk),4916,4332,1238932,Tepat Waktu
+608,9/29/2026,Jambi,PT Pembangunan Perumahan,Bendungan & Irigasi,OPC Type I,Big Bag 1 Ton,5267,5722,1216602,Terlambat
+609,10/6/2026,Sumatera Utara,PT Wijaya Karya,Infrastruktur Jembatan,PCC,Zak 50 Kg,4606,4462,1252064,Terlambat
+610,5/29/2026,Bengkulu,PT Waskita Karya,Infrastruktur Jalan,OPC Type V,Curah (Bulk),2816,2901,1133809,Tepat Waktu
+611,1/1/2026,Sumatera Barat,PT Pembangunan Perumahan,Infrastruktur Jalan,OPC Type V,Curah (Bulk),4305,4034,1195880,Terlambat
+612,3/6/2026,Sumatera Barat,PT Hutama Karya,Kawasan Industri,OPC Type V,Curah (Bulk),2293,2475,1224827,Terlambat
+613,9/29/2026,Kepulauan Riau,PT Waskita Karya,Ready-Mix / Precast,OPC Type V,Curah (Bulk),2577,2606,1146329,Tepat Waktu
+614,5/30/2026,Jambi,PT Hutama Karya,Kawasan Industri,PCC,Curah (Bulk),1367,1437,1281508,Tepat Waktu
+615,12/8/2025,Sumatera Barat,PT Adhi Karya,Bendungan & Irigasi,OPC Type II,Zak 50 Kg,5879,5700,1222636,Tepat Waktu
+616,2/13/2026,Sumatera Selatan,PT Wijaya Karya,Gedung Komersial,OPC Type II,Big Bag 1 Ton,3302,3005,1216262,Tepat Waktu
+617,5/25/2026,Riau,PT Pembangunan Perumahan,Ready-Mix / Precast,OPC Type V,Zak 50 Kg,5337,5339,1288155,Tepat Waktu
+618,5/15/2026,Sumatera Selatan,PT Jaya Konstruksi,Pelabuhan & Dermaga,OPC Type V,Big Bag 1 Ton,2961,3238,1295807,Terlambat
+619,6/28/2026,Sumatera Barat,PT Adhi Karya,Infrastruktur Jalan,PCC,Curah (Bulk),2561,2728,1147599,Tepat Waktu
+620,6/4/2026,Sumatera Selatan,PT Brantas Abipraya,Ready-Mix / Precast,OPC Type II,Zak 50 Kg,4563,4798,1147257,Terlambat
+621,1/5/2026,Jambi,PT Brantas Abipraya,Infrastruktur Jalan,PCC,Big Bag 1 Ton,2055,2003,1195019,Tepat Waktu
+622,11/15/2026,Riau,PT Waskita Karya,Infrastruktur Jalan,PCC,Big Bag 1 Ton,5719,4885,1250127,Tepat Waktu
+623,7/28/2026,Sumatera Barat,PT Brantas Abipraya,Kawasan Industri,OPC Type I,Curah (Bulk),1383,1433,1165827,Tepat Waktu
+624,4/14/2026,Sumatera Utara,PT Pembangunan Perumahan,Bendungan & Irigasi,OPC Type I,Curah (Bulk),1035,965,1154935,Tepat Waktu
+625,9/24/2026,Kepulauan Riau,PT Nindya Karya,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,1825,1669,1157655,Tepat Waktu
+626,6/17/2026,Sumatera Selatan,PT Waskita Karya,Kawasan Industri,PCC,Big Bag 1 Ton,3252,3109,1262319,Tepat Waktu
+627,12/23/2025,Jambi,PT Waskita Karya,Infrastruktur Jalan,PCC,Zak 50 Kg,5627,5489,1273051,Terlambat
+628,12/10/2025,Jambi,PT Pembangunan Perumahan,Kawasan Industri,OPC Type II,Curah (Bulk),3178,2897,1226030,Tepat Waktu
+629,11/22/2026,Sumatera Selatan,PT Hutama Karya,Gedung Komersial,OPC Type II,Big Bag 1 Ton,5738,5452,1165338,Terlambat
+630,12/13/2025,Riau,PT Wijaya Karya,Bendungan & Irigasi,OPC Type II,Big Bag 1 Ton,4640,4202,1226715,Tepat Waktu
+631,11/23/2026,Sumatera Selatan,PT Waskita Karya,Ready-Mix / Precast,OPC Type II,Curah (Bulk),5284,4910,1267660,Terlambat
+632,5/8/2026,Sumatera Barat,PT Hutama Karya,Kawasan Industri,OPC Type V,Big Bag 1 Ton,4687,4811,1293852,Tepat Waktu
+633,12/20/2025,Sumatera Utara,PT Pembangunan Perumahan,Kawasan Industri,PCC,Zak 50 Kg,1058,1048,1151521,Tepat Waktu
+634,5/2/2026,Sumatera Barat,PT Nindya Karya,Kawasan Industri,OPC Type II,Zak 50 Kg,3688,3234,1160115,Tepat Waktu
+635,6/11/2026,Sumatera Selatan,PT Pembangunan Perumahan,Infrastruktur Jalan,PCC,Zak 50 Kg,5014,4962,1276195,Tepat Waktu
+636,5/2/2026,Sumatera Selatan,PT Nindya Karya,Gedung Komersial,OPC Type I,Curah (Bulk),5869,5592,1176069,Terlambat
+637,4/11/2026,Sumatera Barat,PT Nindya Karya,Bendungan & Irigasi,PCC,Big Bag 1 Ton,1790,1961,1278151,Terlambat
+638,7/30/2026,Sumatera Barat,PT Pembangunan Perumahan,Infrastruktur Jalan,OPC Type II,Zak 50 Kg,3096,3391,1193279,Tepat Waktu
+639,12/13/2025,Sumatera Selatan,PT Waskita Karya,Infrastruktur Jembatan,OPC Type I,Zak 50 Kg,2269,2040,1171978,Terlambat
+640,8/16/2026,Riau,PT Nindya Karya,Ready-Mix / Precast,OPC Type I,Big Bag 1 Ton,2337,2341,1171765,Tepat Waktu
+641,9/8/2026,Bengkulu,PT Jaya Konstruksi,Ready-Mix / Precast,PCC,Zak 50 Kg,1513,1481,1164199,Terlambat
+642,7/22/2026,Sumatera Selatan,PT Adhi Karya,Pelabuhan & Dermaga,OPC Type V,Zak 50 Kg,3725,4072,1288034,Terlambat
+643,5/11/2026,Sumatera Selatan,PT Wijaya Karya,Ready-Mix / Precast,OPC Type II,Zak 50 Kg,3573,3462,1229929,Tepat Waktu
+644,12/20/2025,Riau,PT Waskita Karya,Infrastruktur Jembatan,OPC Type I,Big Bag 1 Ton,1365,1322,1297991,Tepat Waktu
+645,3/7/2026,Riau,PT Hutama Karya,Kawasan Industri,PCC,Zak 50 Kg,4712,4141,1136652,Tepat Waktu
+646,9/16/2026,Bengkulu,PT Adhi Karya,Ready-Mix / Precast,OPC Type V,Curah (Bulk),5098,4601,1218796,Tepat Waktu
+647,6/7/2026,Riau,PT Nindya Karya,Infrastruktur Jembatan,OPC Type II,Zak 50 Kg,5354,5774,1173477,Tepat Waktu
+648,4/30/2026,Bengkulu,PT Jaya Konstruksi,Infrastruktur Jalan,OPC Type I,Zak 50 Kg,1616,1735,1256264,Tepat Waktu
+649,9/18/2026,Bengkulu,PT Jaya Konstruksi,Kawasan Industri,OPC Type V,Big Bag 1 Ton,5608,6104,1235728,Tepat Waktu
+650,9/30/2026,Sumatera Selatan,PT Brantas Abipraya,Ready-Mix / Precast,PCC,Curah (Bulk),3516,3303,1223409,Tepat Waktu
+651,9/15/2026,Sumatera Selatan,PT Hutama Karya,Infrastruktur Jalan,OPC Type V,Zak 50 Kg,3727,3363,1210199,Tepat Waktu
+652,2/25/2026,Sumatera Utara,PT Adhi Karya,Kawasan Industri,OPC Type V,Curah (Bulk),4039,4375,1280303,Tepat Waktu
+653,3/28/2026,Sumatera Barat,PT Adhi Karya,Infrastruktur Jembatan,PCC,Zak 50 Kg,3929,4318,1281883,Terlambat
+654,8/8/2026,Jambi,PT Adhi Karya,Kawasan Industri,OPC Type V,Big Bag 1 Ton,5461,5097,1220694,Tepat Waktu
+655,6/29/2026,Jambi,PT Wijaya Karya,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,5641,5839,1281713,Tepat Waktu
+656,5/18/2026,Sumatera Barat,PT Pembangunan Perumahan,Pelabuhan & Dermaga,OPC Type II,Big Bag 1 Ton,4376,4130,1191189,Tepat Waktu
+657,6/21/2026,Sumatera Selatan,PT Nindya Karya,Infrastruktur Jalan,PCC,Zak 50 Kg,2730,2765,1206813,Terlambat
+658,10/21/2026,Jambi,PT Wijaya Karya,Kawasan Industri,OPC Type I,Curah (Bulk),3421,3659,1282684,Tepat Waktu
+659,11/19/2026,Jambi,PT Brantas Abipraya,Kawasan Industri,OPC Type V,Curah (Bulk),5505,5794,1145621,Tepat Waktu
+660,1/27/2026,Sumatera Utara,PT Brantas Abipraya,Infrastruktur Jembatan,OPC Type II,Curah (Bulk),1871,1991,1189634,Tepat Waktu
+661,7/28/2026,Sumatera Selatan,PT Jaya Konstruksi,Gedung Komersial,OPC Type II,Big Bag 1 Ton,5900,5942,1168850,Tepat Waktu
+662,1/4/2026,Bengkulu,PT Pembangunan Perumahan,Kawasan Industri,OPC Type II,Big Bag 1 Ton,3448,3214,1142366,Terlambat
+663,6/24/2026,Riau,PT Nindya Karya,Ready-Mix / Precast,OPC Type II,Big Bag 1 Ton,5816,5121,1222714,Tepat Waktu
+664,8/14/2026,Kepulauan Riau,PT Wijaya Karya,Bendungan & Irigasi,OPC Type II,Big Bag 1 Ton,2411,2634,1269570,Tepat Waktu
+665,9/24/2026,Kepulauan Riau,PT Hutama Karya,Infrastruktur Jalan,OPC Type II,Zak 50 Kg,3014,3131,1146508,Terlambat
+666,4/27/2026,Riau,PT Hutama Karya,Bendungan & Irigasi,OPC Type II,Zak 50 Kg,2092,2151,1190102,Tepat Waktu
+667,4/18/2026,Kepulauan Riau,PT Brantas Abipraya,Infrastruktur Jembatan,OPC Type V,Big Bag 1 Ton,2537,2790,1270618,Tepat Waktu
+668,5/29/2026,Kepulauan Riau,PT Hutama Karya,Ready-Mix / Precast,OPC Type II,Zak 50 Kg,3147,3342,1227712,Tepat Waktu
+669,1/27/2026,Kepulauan Riau,PT Waskita Karya,Ready-Mix / Precast,OPC Type II,Zak 50 Kg,3854,4008,1227948,Terlambat
+670,8/24/2026,Bengkulu,PT Nindya Karya,Pelabuhan & Dermaga,OPC Type V,Big Bag 1 Ton,4234,4122,1213341,Tepat Waktu
+671,2/15/2026,Riau,PT Waskita Karya,Infrastruktur Jembatan,OPC Type V,Curah (Bulk),2043,2074,1225017,Terlambat
+672,5/21/2026,Sumatera Barat,PT Jaya Konstruksi,Gedung Komersial,OPC Type V,Big Bag 1 Ton,4240,4022,1202371,Tepat Waktu
+673,4/29/2026,Sumatera Barat,PT Waskita Karya,Pelabuhan & Dermaga,OPC Type II,Zak 50 Kg,5200,4834,1275106,Tepat Waktu
+674,4/10/2026,Sumatera Utara,PT Brantas Abipraya,Ready-Mix / Precast,OPC Type II,Big Bag 1 Ton,2904,2568,1216650,Tepat Waktu
+675,8/28/2026,Riau,PT Pembangunan Perumahan,Gedung Komersial,OPC Type V,Zak 50 Kg,4138,3740,1143341,Tepat Waktu
+676,8/12/2026,Sumatera Utara,PT Pembangunan Perumahan,Gedung Komersial,PCC,Zak 50 Kg,4122,4024,1268688,Tepat Waktu
+677,9/30/2026,Jambi,PT Waskita Karya,Kawasan Industri,OPC Type II,Zak 50 Kg,3550,3120,1173691,Tepat Waktu
+678,3/24/2026,Sumatera Selatan,PT Pembangunan Perumahan,Infrastruktur Jembatan,OPC Type II,Zak 50 Kg,1363,1434,1161396,Tepat Waktu
+679,12/28/2025,Jambi,PT Jaya Konstruksi,Gedung Komersial,OPC Type II,Curah (Bulk),5064,5396,1269752,Tepat Waktu
+680,5/26/2026,Sumatera Selatan,PT Hutama Karya,Gedung Komersial,OPC Type V,Curah (Bulk),3982,3689,1159952,Tepat Waktu
+681,3/6/2026,Bengkulu,PT Waskita Karya,Ready-Mix / Precast,OPC Type II,Big Bag 1 Ton,4163,4350,1211297,Tepat Waktu
+682,6/23/2026,Jambi,PT Adhi Karya,Infrastruktur Jembatan,OPC Type I,Big Bag 1 Ton,4630,5070,1221506,Tepat Waktu
+683,1/28/2026,Jambi,PT Wijaya Karya,Infrastruktur Jembatan,OPC Type I,Big Bag 1 Ton,1741,1701,1214029,Tepat Waktu
+684,12/27/2025,Bengkulu,PT Wijaya Karya,Bendungan & Irigasi,OPC Type II,Curah (Bulk),1825,1887,1294475,Tepat Waktu
+685,8/6/2026,Jambi,PT Adhi Karya,Ready-Mix / Precast,OPC Type V,Big Bag 1 Ton,4430,4768,1250642,Tepat Waktu
+686,1/30/2026,Riau,PT Waskita Karya,Infrastruktur Jalan,PCC,Curah (Bulk),3871,3325,1191081,Tepat Waktu
+687,1/29/2026,Jambi,PT Jaya Konstruksi,Infrastruktur Jembatan,OPC Type V,Zak 50 Kg,3740,3535,1270254,Tepat Waktu
+688,6/27/2026,Jambi,PT Wijaya Karya,Ready-Mix / Precast,PCC,Big Bag 1 Ton,3052,3175,1178143,Tepat Waktu
+689,7/23/2026,Bengkulu,PT Hutama Karya,Infrastruktur Jembatan,OPC Type II,Big Bag 1 Ton,1813,1883,1231591,Tepat Waktu
+690,7/3/2026,Sumatera Barat,PT Pembangunan Perumahan,Gedung Komersial,OPC Type II,Big Bag 1 Ton,2455,2423,1226928,Tepat Waktu
+691,7/14/2026,Sumatera Utara,PT Adhi Karya,Infrastruktur Jembatan,OPC Type I,Big Bag 1 Ton,3936,4127,1230239,Tepat Waktu
+692,2/28/2026,Sumatera Barat,PT Adhi Karya,Pelabuhan & Dermaga,OPC Type V,Curah (Bulk),4118,4236,1270103,Tepat Waktu
+693,5/24/2026,Sumatera Barat,PT Adhi Karya,Kawasan Industri,PCC,Big Bag 1 Ton,5975,5934,1269394,Tepat Waktu
+694,2/7/2026,Riau,PT Waskita Karya,Infrastruktur Jembatan,OPC Type I,Big Bag 1 Ton,3315,3284,1141352,Tepat Waktu
+695,6/23/2026,Kepulauan Riau,PT Adhi Karya,Gedung Komersial,OPC Type I,Curah (Bulk),3263,3278,1297759,Tepat Waktu
+696,1/23/2026,Kepulauan Riau,PT Brantas Abipraya,Gedung Komersial,OPC Type V,Zak 50 Kg,5140,4396,1186960,Tepat Waktu
+697,5/29/2026,Riau,PT Adhi Karya,Gedung Komersial,OPC Type I,Big Bag 1 Ton,2896,3157,1241002,Terlambat
+698,4/27/2026,Sumatera Selatan,PT Hutama Karya,Infrastruktur Jalan,PCC,Big Bag 1 Ton,1159,1269,1169474,Tepat Waktu
+699,6/11/2026,Kepulauan Riau,PT Nindya Karya,Infrastruktur Jembatan,OPC Type V,Zak 50 Kg,3883,3888,1238619,Tepat Waktu
+700,1/23/2026,Riau,PT Adhi Karya,Infrastruktur Jalan,OPC Type II,Zak 50 Kg,2149,2129,1210952,Tepat Waktu
+701,1/8/2026,Sumatera Selatan,PT Nindya Karya,Pelabuhan & Dermaga,OPC Type II,Curah (Bulk),4840,4982,1227212,Terlambat
+702,2/4/2026,Sumatera Utara,PT Waskita Karya,Infrastruktur Jalan,OPC Type II,Zak 50 Kg,4026,3990,1170594,Tepat Waktu
+703,4/13/2026,Riau,PT Jaya Konstruksi,Pelabuhan & Dermaga,OPC Type V,Curah (Bulk),1189,1147,1266573,Tepat Waktu
+704,1/15/2026,Riau,PT Pembangunan Perumahan,Infrastruktur Jembatan,OPC Type V,Curah (Bulk),2214,2121,1230279,Tepat Waktu
+705,7/25/2026,Sumatera Barat,PT Brantas Abipraya,Kawasan Industri,OPC Type I,Big Bag 1 Ton,1274,1129,1248555,Tepat Waktu
+706,7/9/2026,Jambi,PT Hutama Karya,Kawasan Industri,PCC,Big Bag 1 Ton,4115,4428,1182775,Tepat Waktu
+707,10/20/2026,Bengkulu,PT Pembangunan Perumahan,Gedung Komersial,PCC,Big Bag 1 Ton,4840,5271,1241031,Terlambat
+708,1/2/2026,Sumatera Selatan,PT Waskita Karya,Infrastruktur Jembatan,OPC Type II,Zak 50 Kg,2291,2232,1296513,Terlambat
+709,5/29/2026,Sumatera Utara,PT Waskita Karya,Kawasan Industri,OPC Type V,Curah (Bulk),5700,5713,1265867,Terlambat
+710,3/1/2026,Sumatera Barat,PT Waskita Karya,Ready-Mix / Precast,PCC,Curah (Bulk),5962,5926,1160840,Tepat Waktu
+711,7/29/2026,Sumatera Barat,PT Nindya Karya,Infrastruktur Jembatan,PCC,Big Bag 1 Ton,4345,3989,1130224,Tepat Waktu
+712,5/14/2026,Bengkulu,PT Hutama Karya,Gedung Komersial,PCC,Curah (Bulk),3923,3915,1298755,Tepat Waktu
+713,3/27/2026,Bengkulu,PT Jaya Konstruksi,Pelabuhan & Dermaga,PCC,Zak 50 Kg,2499,2161,1133672,Tepat Waktu
+714,7/11/2026,Bengkulu,PT Pembangunan Perumahan,Infrastruktur Jalan,OPC Type I,Curah (Bulk),1116,1217,1183476,Tepat Waktu
+715,12/16/2025,Sumatera Utara,PT Hutama Karya,Gedung Komersial,OPC Type I,Zak 50 Kg,4848,5203,1208199,Terlambat
+716,5/10/2026,Sumatera Utara,PT Wijaya Karya,Infrastruktur Jalan,OPC Type II,Curah (Bulk),3801,3738,1223967,Tepat Waktu
+717,8/31/2026,Riau,PT Brantas Abipraya,Pelabuhan & Dermaga,OPC Type II,Zak 50 Kg,4383,4681,1173788,Terlambat
+718,10/6/2026,Bengkulu,PT Jaya Konstruksi,Kawasan Industri,OPC Type V,Big Bag 1 Ton,3546,3803,1249284,Tepat Waktu
+719,12/30/2025,Kepulauan Riau,PT Wijaya Karya,Kawasan Industri,OPC Type I,Big Bag 1 Ton,1776,1574,1249402,Tepat Waktu
+720,8/21/2026,Sumatera Barat,PT Pembangunan Perumahan,Kawasan Industri,OPC Type V,Zak 50 Kg,4627,4188,1168704,Tepat Waktu
+721,6/19/2026,Sumatera Utara,PT Nindya Karya,Kawasan Industri,OPC Type II,Big Bag 1 Ton,3384,3068,1207765,Tepat Waktu
+722,4/21/2026,Sumatera Selatan,PT Hutama Karya,Bendungan & Irigasi,OPC Type II,Curah (Bulk),4799,4544,1166103,Tepat Waktu
+723,6/13/2026,Sumatera Barat,PT Brantas Abipraya,Kawasan Industri,OPC Type II,Zak 50 Kg,1025,955,1213069,Tepat Waktu
+724,8/2/2026,Kepulauan Riau,PT Adhi Karya,Kawasan Industri,OPC Type V,Curah (Bulk),4837,4892,1185122,Tepat Waktu
+725,8/15/2026,Bengkulu,PT Waskita Karya,Bendungan & Irigasi,OPC Type V,Zak 50 Kg,1393,1351,1158974,Tepat Waktu
+726,8/23/2026,Sumatera Utara,PT Adhi Karya,Infrastruktur Jembatan,PCC,Zak 50 Kg,4879,4237,1252366,Tepat Waktu
+727,7/23/2026,Sumatera Selatan,PT Jaya Konstruksi,Infrastruktur Jalan,OPC Type I,Zak 50 Kg,3312,3581,1264738,Tepat Waktu
+728,2/18/2026,Bengkulu,PT Brantas Abipraya,Infrastruktur Jalan,PCC,Zak 50 Kg,4550,4547,1282620,Tepat Waktu
+729,2/26/2026,Kepulauan Riau,PT Wijaya Karya,Infrastruktur Jalan,OPC Type II,Zak 50 Kg,1643,1655,1261048,Terlambat
+730,12/16/2025,Sumatera Selatan,PT Waskita Karya,Kawasan Industri,OPC Type I,Zak 50 Kg,1466,1494,1186152,Tepat Waktu
+731,11/22/2026,Riau,PT Pembangunan Perumahan,Kawasan Industri,OPC Type II,Big Bag 1 Ton,2325,2525,1186585,Tepat Waktu
+732,3/20/2026,Sumatera Barat,PT Nindya Karya,Pelabuhan & Dermaga,OPC Type II,Zak 50 Kg,1725,1856,1210069,Tepat Waktu
+733,12/24/2025,Kepulauan Riau,PT Waskita Karya,Ready-Mix / Precast,OPC Type V,Curah (Bulk),5182,5034,1272228,Terlambat
+734,5/27/2026,Riau,PT Nindya Karya,Bendungan & Irigasi,OPC Type I,Zak 50 Kg,2267,2084,1213007,Tepat Waktu
+735,12/10/2025,Sumatera Selatan,PT Nindya Karya,Infrastruktur Jalan,OPC Type V,Zak 50 Kg,1401,1510,1197791,Tepat Waktu
+736,11/9/2026,Sumatera Barat,PT Nindya Karya,Ready-Mix / Precast,OPC Type II,Zak 50 Kg,2006,2107,1223905,Tepat Waktu
+737,12/13/2025,Sumatera Selatan,PT Hutama Karya,Infrastruktur Jalan,OPC Type V,Curah (Bulk),5609,6012,1141914,Tepat Waktu
+738,10/15/2026,Jambi,PT Adhi Karya,Infrastruktur Jembatan,OPC Type II,Big Bag 1 Ton,5600,5662,1221341,Tepat Waktu
+739,8/21/2026,Riau,PT Nindya Karya,Infrastruktur Jalan,OPC Type V,Curah (Bulk),5093,5193,1270230,Tepat Waktu
+740,10/12/2026,Sumatera Barat,PT Waskita Karya,Kawasan Industri,OPC Type V,Curah (Bulk),3561,3161,1155215,Tepat Waktu
+741,6/29/2026,Jambi,PT Nindya Karya,Bendungan & Irigasi,PCC,Big Bag 1 Ton,5835,5881,1261358,Tepat Waktu
+742,3/25/2026,Jambi,PT Brantas Abipraya,Kawasan Industri,OPC Type II,Curah (Bulk),4375,3974,1227338,Terlambat
+743,11/11/2026,Bengkulu,PT Adhi Karya,Infrastruktur Jalan,OPC Type II,Zak 50 Kg,1518,1652,1210502,Tepat Waktu
+744,2/5/2026,Sumatera Utara,PT Pembangunan Perumahan,Gedung Komersial,OPC Type I,Curah (Bulk),2201,2195,1207338,Tepat Waktu
+745,5/5/2026,Sumatera Utara,PT Wijaya Karya,Ready-Mix / Precast,PCC,Zak 50 Kg,4079,4407,1214473,Tepat Waktu
+746,3/16/2026,Jambi,PT Waskita Karya,Infrastruktur Jalan,PCC,Curah (Bulk),1471,1498,1243681,Tepat Waktu
+747,6/4/2026,Sumatera Selatan,PT Nindya Karya,Bendungan & Irigasi,PCC,Curah (Bulk),5153,4991,1269917,Tepat Waktu
+748,12/29/2025,Jambi,PT Nindya Karya,Infrastruktur Jembatan,PCC,Curah (Bulk),3638,3794,1189654,Terlambat
+749,8/28/2026,Kepulauan Riau,PT Adhi Karya,Ready-Mix / Precast,OPC Type V,Zak 50 Kg,1627,1683,1238482,Tepat Waktu
+750,6/23/2026,Jambi,PT Brantas Abipraya,Bendungan & Irigasi,OPC Type I,Zak 50 Kg,4674,4419,1243981,Tepat Waktu
+751,6/26/2026,Bengkulu,PT Hutama Karya,Infrastruktur Jembatan,PCC,Zak 50 Kg,5833,5298,1191276,Tepat Waktu
+752,10/26/2026,Sumatera Utara,PT Wijaya Karya,Gedung Komersial,OPC Type V,Curah (Bulk),2098,2160,1165996,Tepat Waktu
+753,5/4/2026,Riau,PT Jaya Konstruksi,Ready-Mix / Precast,PCC,Curah (Bulk),5319,4762,1160995,Terlambat
+754,8/17/2026,Bengkulu,PT Adhi Karya,Bendungan & Irigasi,PCC,Big Bag 1 Ton,1045,933,1244377,Tepat Waktu
+755,3/7/2026,Sumatera Utara,PT Nindya Karya,Bendungan & Irigasi,PCC,Big Bag 1 Ton,4763,5198,1218415,Tepat Waktu
+756,10/23/2026,Sumatera Barat,PT Waskita Karya,Ready-Mix / Precast,OPC Type II,Zak 50 Kg,5108,4825,1235375,Terlambat
+757,3/21/2026,Riau,PT Wijaya Karya,Gedung Komersial,PCC,Big Bag 1 Ton,5122,4526,1278158,Terlambat
+758,11/7/2026,Sumatera Utara,PT Brantas Abipraya,Kawasan Industri,OPC Type II,Zak 50 Kg,4807,4797,1194215,Terlambat
+759,3/24/2026,Jambi,PT Brantas Abipraya,Gedung Komersial,OPC Type V,Big Bag 1 Ton,5177,5493,1264471,Tepat Waktu
+760,6/5/2026,Sumatera Utara,PT Adhi Karya,Bendungan & Irigasi,PCC,Curah (Bulk),5635,5542,1164379,Tepat Waktu
+761,4/17/2026,Sumatera Selatan,PT Pembangunan Perumahan,Kawasan Industri,PCC,Big Bag 1 Ton,2630,2381,1284285,Tepat Waktu
+762,6/18/2026,Jambi,PT Nindya Karya,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,4352,4402,1279872,Tepat Waktu
+763,9/23/2026,Sumatera Selatan,PT Jaya Konstruksi,Infrastruktur Jembatan,OPC Type II,Big Bag 1 Ton,1007,941,1148370,Tepat Waktu
+764,3/18/2026,Sumatera Selatan,PT Jaya Konstruksi,Pelabuhan & Dermaga,OPC Type II,Zak 50 Kg,2098,1966,1157915,Tepat Waktu
+765,11/17/2026,Bengkulu,PT Brantas Abipraya,Bendungan & Irigasi,PCC,Zak 50 Kg,4834,4112,1298545,Tepat Waktu
+766,10/31/2026,Kepulauan Riau,PT Nindya Karya,Gedung Komersial,OPC Type II,Curah (Bulk),1569,1439,1161560,Tepat Waktu
+767,10/10/2026,Bengkulu,PT Waskita Karya,Infrastruktur Jembatan,OPC Type I,Curah (Bulk),2360,2107,1152024,Tepat Waktu
+768,4/21/2026,Sumatera Selatan,PT Pembangunan Perumahan,Bendungan & Irigasi,PCC,Curah (Bulk),2329,2110,1183291,Tepat Waktu
+769,12/23/2025,Jambi,PT Pembangunan Perumahan,Infrastruktur Jalan,OPC Type II,Zak 50 Kg,5838,5903,1227881,Terlambat
+770,8/12/2026,Sumatera Selatan,PT Wijaya Karya,Infrastruktur Jembatan,PCC,Big Bag 1 Ton,2605,2743,1145270,Tepat Waktu
+771,5/18/2026,Sumatera Selatan,PT Adhi Karya,Gedung Komersial,OPC Type II,Zak 50 Kg,3053,2821,1189545,Tepat Waktu
+772,2/15/2026,Sumatera Selatan,PT Adhi Karya,Infrastruktur Jembatan,OPC Type II,Big Bag 1 Ton,2992,2554,1141322,Tepat Waktu
+773,12/19/2025,Bengkulu,PT Jaya Konstruksi,Pelabuhan & Dermaga,OPC Type I,Curah (Bulk),4278,3684,1179047,Tepat Waktu
+774,4/11/2026,Sumatera Selatan,PT Waskita Karya,Infrastruktur Jalan,OPC Type I,Big Bag 1 Ton,5330,5513,1217298,Tepat Waktu
+775,4/19/2026,Sumatera Utara,PT Hutama Karya,Gedung Komersial,OPC Type V,Zak 50 Kg,4630,4746,1267333,Terlambat
+776,4/15/2026,Sumatera Barat,PT Hutama Karya,Ready-Mix / Precast,OPC Type V,Zak 50 Kg,3258,3202,1143070,Terlambat
+777,12/20/2025,Jambi,PT Waskita Karya,Kawasan Industri,OPC Type I,Big Bag 1 Ton,1474,1480,1224274,Tepat Waktu
+778,10/5/2026,Riau,PT Hutama Karya,Gedung Komersial,OPC Type V,Zak 50 Kg,2160,1858,1149781,Terlambat
+779,7/14/2026,Jambi,PT Hutama Karya,Kawasan Industri,OPC Type I,Big Bag 1 Ton,4588,4111,1164554,Tepat Waktu
+780,7/31/2026,Sumatera Selatan,PT Nindya Karya,Kawasan Industri,OPC Type I,Zak 50 Kg,4360,3870,1250963,Tepat Waktu
+781,11/14/2026,Bengkulu,PT Wijaya Karya,Gedung Komersial,OPC Type II,Zak 50 Kg,5628,4874,1147411,Tepat Waktu
+782,12/29/2025,Bengkulu,PT Hutama Karya,Kawasan Industri,OPC Type II,Big Bag 1 Ton,2345,2363,1222897,Tepat Waktu
+783,11/28/2026,Sumatera Barat,PT Pembangunan Perumahan,Infrastruktur Jalan,OPC Type V,Big Bag 1 Ton,1376,1246,1138898,Tepat Waktu
+784,3/15/2026,Sumatera Selatan,PT Waskita Karya,Infrastruktur Jalan,OPC Type V,Curah (Bulk),4461,3935,1191080,Tepat Waktu
+785,6/26/2026,Sumatera Barat,PT Pembangunan Perumahan,Pelabuhan & Dermaga,PCC,Curah (Bulk),3891,3511,1295225,Tepat Waktu
+786,11/6/2026,Riau,PT Waskita Karya,Bendungan & Irigasi,OPC Type I,Zak 50 Kg,1810,1986,1237082,Tepat Waktu
+787,3/7/2026,Sumatera Utara,PT Pembangunan Perumahan,Gedung Komersial,OPC Type V,Zak 50 Kg,5317,5367,1296064,Tepat Waktu
+788,4/13/2026,Kepulauan Riau,PT Hutama Karya,Ready-Mix / Precast,OPC Type V,Zak 50 Kg,5824,6256,1179211,Tepat Waktu
+789,9/24/2026,Bengkulu,PT Nindya Karya,Ready-Mix / Precast,OPC Type I,Big Bag 1 Ton,5213,4690,1152504,Tepat Waktu
+790,4/9/2026,Jambi,PT Waskita Karya,Infrastruktur Jembatan,OPC Type II,Big Bag 1 Ton,3916,4252,1262386,Terlambat
+791,8/8/2026,Sumatera Barat,PT Jaya Konstruksi,Infrastruktur Jalan,PCC,Big Bag 1 Ton,4253,4377,1245654,Tepat Waktu
+792,1/7/2026,Riau,PT Hutama Karya,Gedung Komersial,PCC,Curah (Bulk),2495,2482,1151573,Tepat Waktu
+793,3/15/2026,Jambi,PT Hutama Karya,Infrastruktur Jembatan,PCC,Zak 50 Kg,4942,4505,1206487,Tepat Waktu
+794,9/8/2026,Bengkulu,PT Nindya Karya,Gedung Komersial,OPC Type II,Big Bag 1 Ton,5966,6381,1215404,Tepat Waktu
+795,12/26/2025,Kepulauan Riau,PT Wijaya Karya,Pelabuhan & Dermaga,PCC,Zak 50 Kg,3052,3165,1241663,Tepat Waktu
+796,6/18/2026,Kepulauan Riau,PT Pembangunan Perumahan,Ready-Mix / Precast,PCC,Curah (Bulk),2782,3026,1165971,Tepat Waktu
+797,12/27/2025,Sumatera Utara,PT Pembangunan Perumahan,Infrastruktur Jalan,OPC Type II,Big Bag 1 Ton,4289,4349,1222781,Tepat Waktu
+798,10/26/2026,Sumatera Utara,PT Brantas Abipraya,Gedung Komersial,OPC Type II,Big Bag 1 Ton,4506,3892,1209310,Tepat Waktu
+799,8/12/2026,Sumatera Selatan,PT Nindya Karya,Bendungan & Irigasi,OPC Type V,Zak 50 Kg,2889,2841,1154850,Tepat Waktu
+800,9/2/2026,Sumatera Selatan,PT Nindya Karya,Bendungan & Irigasi,OPC Type V,Curah (Bulk),1272,1088,1291045,Tepat Waktu
+801,9/22/2026,Jambi,PT Jaya Konstruksi,Ready-Mix / Precast,OPC Type I,Curah (Bulk),4497,4444,1262341,Terlambat
+802,8/3/2026,Riau,PT Jaya Konstruksi,Bendungan & Irigasi,OPC Type II,Big Bag 1 Ton,5142,5346,1287939,Tepat Waktu
+803,6/20/2026,Sumatera Utara,PT Pembangunan Perumahan,Pelabuhan & Dermaga,PCC,Curah (Bulk),4156,4263,1154399,Tepat Waktu
+804,1/10/2026,Riau,PT Jaya Konstruksi,Ready-Mix / Precast,OPC Type I,Curah (Bulk),3595,3236,1172446,Tepat Waktu
+805,2/6/2026,Sumatera Utara,PT Brantas Abipraya,Kawasan Industri,OPC Type V,Curah (Bulk),1968,1976,1226529,Terlambat
+806,5/14/2026,Riau,PT Nindya Karya,Bendungan & Irigasi,OPC Type II,Curah (Bulk),5794,5995,1266277,Tepat Waktu
+807,5/13/2026,Sumatera Utara,PT Jaya Konstruksi,Kawasan Industri,OPC Type I,Big Bag 1 Ton,1045,1088,1294593,Terlambat
+808,12/11/2025,Sumatera Utara,PT Nindya Karya,Pelabuhan & Dermaga,OPC Type V,Zak 50 Kg,4260,3917,1280417,Tepat Waktu
+809,9/10/2026,Jambi,PT Brantas Abipraya,Bendungan & Irigasi,OPC Type I,Zak 50 Kg,1626,1768,1276900,Tepat Waktu
+810,11/1/2026,Bengkulu,PT Wijaya Karya,Gedung Komersial,OPC Type II,Big Bag 1 Ton,1497,1631,1207702,Terlambat
+811,12/26/2025,Sumatera Utara,PT Jaya Konstruksi,Infrastruktur Jembatan,OPC Type II,Zak 50 Kg,4502,4437,1290950,Tepat Waktu
+812,7/12/2026,Sumatera Utara,PT Jaya Konstruksi,Infrastruktur Jembatan,OPC Type I,Curah (Bulk),2318,2487,1209206,Tepat Waktu
+813,5/15/2026,Kepulauan Riau,PT Pembangunan Perumahan,Kawasan Industri,PCC,Curah (Bulk),2188,1915,1262993,Tepat Waktu
+814,11/7/2026,Bengkulu,PT Wijaya Karya,Pelabuhan & Dermaga,PCC,Curah (Bulk),4890,5129,1250257,Tepat Waktu
+815,4/5/2026,Kepulauan Riau,PT Jaya Konstruksi,Pelabuhan & Dermaga,PCC,Curah (Bulk),1446,1551,1286104,Terlambat
+816,4/2/2026,Sumatera Barat,PT Waskita Karya,Ready-Mix / Precast,OPC Type I,Big Bag 1 Ton,2069,1962,1157457,Tepat Waktu
+817,10/24/2026,Bengkulu,PT Hutama Karya,Infrastruktur Jalan,OPC Type II,Curah (Bulk),2651,2719,1173362,Tepat Waktu
+818,1/15/2026,Riau,PT Waskita Karya,Infrastruktur Jalan,PCC,Zak 50 Kg,5735,6263,1164273,Tepat Waktu
+819,12/9/2025,Jambi,PT Wijaya Karya,Kawasan Industri,OPC Type I,Zak 50 Kg,4907,4206,1281127,Tepat Waktu
+820,9/5/2026,Sumatera Utara,PT Jaya Konstruksi,Infrastruktur Jembatan,PCC,Curah (Bulk),3012,3091,1152377,Tepat Waktu
+821,7/2/2026,Jambi,PT Adhi Karya,Ready-Mix / Precast,PCC,Curah (Bulk),2988,3089,1180213,Tepat Waktu
+822,10/23/2026,Sumatera Utara,PT Wijaya Karya,Kawasan Industri,OPC Type I,Zak 50 Kg,2036,1849,1268042,Tepat Waktu
+823,7/12/2026,Riau,PT Jaya Konstruksi,Infrastruktur Jembatan,OPC Type II,Zak 50 Kg,4526,3852,1273966,Tepat Waktu
+824,1/30/2026,Jambi,PT Jaya Konstruksi,Infrastruktur Jalan,OPC Type I,Zak 50 Kg,2498,2256,1152803,Tepat Waktu
+825,2/16/2026,Bengkulu,PT Adhi Karya,Pelabuhan & Dermaga,OPC Type V,Big Bag 1 Ton,5287,5375,1294068,Terlambat
+826,2/9/2026,Riau,PT Nindya Karya,Bendungan & Irigasi,OPC Type II,Zak 50 Kg,1987,1860,1210955,Terlambat
+827,3/3/2026,Riau,PT Wijaya Karya,Ready-Mix / Precast,PCC,Zak 50 Kg,5361,5340,1229004,Terlambat
+828,5/28/2026,Sumatera Barat,PT Waskita Karya,Gedung Komersial,PCC,Curah (Bulk),5511,4835,1283523,Terlambat
+829,5/19/2026,Kepulauan Riau,PT Wijaya Karya,Ready-Mix / Precast,PCC,Zak 50 Kg,4635,4450,1283540,Tepat Waktu
+830,11/29/2026,Sumatera Utara,PT Adhi Karya,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,2425,2193,1194160,Terlambat
+831,3/25/2026,Sumatera Utara,PT Hutama Karya,Bendungan & Irigasi,OPC Type II,Curah (Bulk),1058,951,1270712,Tepat Waktu
+832,3/18/2026,Sumatera Barat,PT Adhi Karya,Ready-Mix / Precast,OPC Type V,Curah (Bulk),1667,1626,1165308,Tepat Waktu
+833,2/27/2026,Sumatera Selatan,PT Pembangunan Perumahan,Kawasan Industri,OPC Type I,Zak 50 Kg,5409,4930,1186098,Terlambat
+834,12/27/2025,Sumatera Selatan,PT Pembangunan Perumahan,Bendungan & Irigasi,OPC Type V,Curah (Bulk),2417,2146,1151968,Tepat Waktu
+835,9/11/2026,Jambi,PT Brantas Abipraya,Bendungan & Irigasi,OPC Type II,Curah (Bulk),2081,2161,1290450,Tepat Waktu
+836,11/9/2026,Sumatera Barat,PT Hutama Karya,Pelabuhan & Dermaga,PCC,Big Bag 1 Ton,5784,6360,1271072,Terlambat
+837,10/19/2026,Sumatera Barat,PT Adhi Karya,Bendungan & Irigasi,PCC,Curah (Bulk),1529,1670,1212916,Tepat Waktu
+838,5/3/2026,Bengkulu,PT Pembangunan Perumahan,Ready-Mix / Precast,OPC Type V,Zak 50 Kg,2420,2534,1144161,Tepat Waktu
+839,11/1/2026,Sumatera Barat,PT Jaya Konstruksi,Infrastruktur Jembatan,PCC,Zak 50 Kg,3103,2802,1136793,Tepat Waktu
+840,8/7/2026,Sumatera Utara,PT Adhi Karya,Infrastruktur Jalan,PCC,Curah (Bulk),3167,3022,1167704,Tepat Waktu
+841,2/12/2026,Riau,PT Adhi Karya,Pelabuhan & Dermaga,PCC,Zak 50 Kg,1975,2081,1168270,Terlambat
+842,3/26/2026,Sumatera Barat,PT Nindya Karya,Kawasan Industri,PCC,Zak 50 Kg,5645,4958,1166762,Terlambat
+843,5/14/2026,Bengkulu,PT Pembangunan Perumahan,Ready-Mix / Precast,PCC,Curah (Bulk),3394,3433,1212596,Tepat Waktu
+844,8/7/2026,Sumatera Barat,PT Waskita Karya,Bendungan & Irigasi,OPC Type I,Curah (Bulk),3358,3019,1272205,Terlambat
+845,5/31/2026,Bengkulu,PT Wijaya Karya,Pelabuhan & Dermaga,PCC,Zak 50 Kg,2845,2432,1267973,Terlambat
+846,7/27/2026,Sumatera Selatan,PT Waskita Karya,Kawasan Industri,OPC Type I,Zak 50 Kg,1043,1028,1293537,Terlambat
+847,12/11/2025,Kepulauan Riau,PT Nindya Karya,Infrastruktur Jalan,OPC Type I,Big Bag 1 Ton,4608,4806,1239191,Tepat Waktu
+848,2/4/2026,Kepulauan Riau,PT Wijaya Karya,Bendungan & Irigasi,PCC,Curah (Bulk),4984,5168,1295451,Tepat Waktu
+849,2/7/2026,Kepulauan Riau,PT Adhi Karya,Gedung Komersial,OPC Type II,Zak 50 Kg,3513,3583,1181884,Tepat Waktu
+850,11/21/2026,Sumatera Barat,PT Nindya Karya,Ready-Mix / Precast,OPC Type I,Zak 50 Kg,4636,4121,1291860,Terlambat
+851,2/15/2026,Jambi,PT Pembangunan Perumahan,Infrastruktur Jembatan,OPC Type V,Zak 50 Kg,5219,5076,1240122,Tepat Waktu
+852,4/22/2026,Sumatera Selatan,PT Pembangunan Perumahan,Kawasan Industri,OPC Type V,Big Bag 1 Ton,5564,5366,1240884,Terlambat
+853,4/14/2026,Riau,PT Nindya Karya,Pelabuhan & Dermaga,PCC,Zak 50 Kg,3918,3916,1230751,Tepat Waktu
+854,9/12/2026,Riau,PT Wijaya Karya,Infrastruktur Jembatan,OPC Type I,Big Bag 1 Ton,3243,3021,1289245,Tepat Waktu
+855,5/1/2026,Sumatera Barat,PT Pembangunan Perumahan,Infrastruktur Jembatan,OPC Type I,Curah (Bulk),2386,2034,1199735,Tepat Waktu
+856,2/28/2026,Jambi,PT Adhi Karya,Ready-Mix / Precast,OPC Type I,Big Bag 1 Ton,1001,903,1136514,Tepat Waktu
+857,12/30/2025,Bengkulu,PT Wijaya Karya,Kawasan Industri,OPC Type V,Big Bag 1 Ton,5046,5363,1282588,Terlambat
+858,1/28/2026,Sumatera Utara,PT Adhi Karya,Ready-Mix / Precast,OPC Type V,Big Bag 1 Ton,2105,2208,1225562,Terlambat
+859,8/3/2026,Kepulauan Riau,PT Pembangunan Perumahan,Kawasan Industri,OPC Type II,Zak 50 Kg,1314,1207,1194013,Terlambat
+860,11/4/2026,Sumatera Barat,PT Pembangunan Perumahan,Ready-Mix / Precast,OPC Type V,Big Bag 1 Ton,4327,4618,1241951,Terlambat
+861,10/6/2026,Riau,PT Pembangunan Perumahan,Pelabuhan & Dermaga,OPC Type I,Curah (Bulk),2387,2252,1200668,Tepat Waktu
+862,5/10/2026,Sumatera Barat,PT Brantas Abipraya,Ready-Mix / Precast,PCC,Big Bag 1 Ton,3706,3584,1284888,Tepat Waktu
+863,1/4/2026,Riau,PT Brantas Abipraya,Infrastruktur Jembatan,OPC Type V,Zak 50 Kg,1359,1491,1195187,Tepat Waktu
+864,11/16/2026,Kepulauan Riau,PT Waskita Karya,Infrastruktur Jalan,OPC Type V,Zak 50 Kg,1625,1430,1143949,Tepat Waktu
+865,6/24/2026,Kepulauan Riau,PT Hutama Karya,Infrastruktur Jalan,OPC Type V,Big Bag 1 Ton,5215,5175,1239103,Tepat Waktu
+866,4/19/2026,Sumatera Barat,PT Hutama Karya,Kawasan Industri,OPC Type V,Big Bag 1 Ton,3445,2978,1167312,Terlambat
+867,10/19/2026,Sumatera Barat,PT Jaya Konstruksi,Pelabuhan & Dermaga,OPC Type II,Curah (Bulk),2484,2581,1256597,Tepat Waktu
+868,12/26/2025,Sumatera Utara,PT Waskita Karya,Kawasan Industri,OPC Type II,Curah (Bulk),2675,2538,1261734,Tepat Waktu
+869,8/20/2026,Sumatera Utara,PT Nindya Karya,Bendungan & Irigasi,OPC Type II,Curah (Bulk),4383,4582,1191897,Terlambat
+870,9/27/2026,Sumatera Utara,PT Hutama Karya,Bendungan & Irigasi,OPC Type V,Curah (Bulk),1857,1890,1270799,Tepat Waktu
+871,10/6/2026,Riau,PT Hutama Karya,Pelabuhan & Dermaga,PCC,Big Bag 1 Ton,1312,1197,1134857,Tepat Waktu
+872,6/4/2026,Kepulauan Riau,PT Adhi Karya,Gedung Komersial,OPC Type I,Curah (Bulk),1524,1650,1215030,Tepat Waktu
+873,8/19/2026,Riau,PT Nindya Karya,Ready-Mix / Precast,OPC Type I,Zak 50 Kg,2563,2631,1247294,Tepat Waktu
+874,9/10/2026,Bengkulu,PT Hutama Karya,Ready-Mix / Precast,PCC,Zak 50 Kg,5866,5484,1209753,Tepat Waktu
+875,1/29/2026,Sumatera Selatan,PT Waskita Karya,Bendungan & Irigasi,OPC Type V,Zak 50 Kg,1159,1133,1209240,Tepat Waktu
+876,3/9/2026,Bengkulu,PT Adhi Karya,Infrastruktur Jalan,OPC Type V,Curah (Bulk),1806,1639,1291122,Tepat Waktu
+877,8/30/2026,Sumatera Barat,PT Hutama Karya,Bendungan & Irigasi,OPC Type I,Big Bag 1 Ton,4198,3779,1177117,Tepat Waktu
+878,10/1/2026,Kepulauan Riau,PT Pembangunan Perumahan,Kawasan Industri,OPC Type V,Zak 50 Kg,1926,1988,1149504,Tepat Waktu
+879,3/13/2026,Sumatera Utara,PT Waskita Karya,Gedung Komersial,OPC Type V,Big Bag 1 Ton,3758,3855,1155361,Tepat Waktu
+880,1/19/2026,Jambi,PT Brantas Abipraya,Bendungan & Irigasi,PCC,Curah (Bulk),2939,2742,1180368,Terlambat
+881,7/25/2026,Sumatera Barat,PT Adhi Karya,Gedung Komersial,OPC Type I,Big Bag 1 Ton,4311,4374,1189901,Terlambat
+882,7/20/2026,Kepulauan Riau,PT Jaya Konstruksi,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,2723,2642,1247175,Tepat Waktu
+883,3/2/2026,Sumatera Barat,PT Adhi Karya,Infrastruktur Jalan,PCC,Curah (Bulk),2312,2473,1246013,Tepat Waktu
+884,11/20/2026,Sumatera Barat,PT Waskita Karya,Gedung Komersial,PCC,Curah (Bulk),4444,4042,1238998,Tepat Waktu
+885,4/11/2026,Riau,PT Adhi Karya,Infrastruktur Jalan,OPC Type II,Curah (Bulk),2384,2622,1144480,Terlambat
+886,9/15/2026,Bengkulu,PT Wijaya Karya,Ready-Mix / Precast,OPC Type I,Curah (Bulk),2103,2226,1215810,Tepat Waktu
+887,12/3/2025,Kepulauan Riau,PT Hutama Karya,Kawasan Industri,PCC,Curah (Bulk),2944,3166,1271918,Tepat Waktu
+888,11/16/2026,Sumatera Selatan,PT Hutama Karya,Infrastruktur Jalan,OPC Type II,Curah (Bulk),1021,1083,1173298,Tepat Waktu
+889,12/26/2025,Jambi,PT Hutama Karya,Gedung Komersial,PCC,Zak 50 Kg,3787,3350,1165732,Tepat Waktu
+890,11/15/2026,Bengkulu,PT Wijaya Karya,Gedung Komersial,OPC Type V,Zak 50 Kg,3724,3353,1204356,Terlambat
+891,6/8/2026,Bengkulu,PT Hutama Karya,Infrastruktur Jalan,OPC Type I,Big Bag 1 Ton,3604,3144,1208916,Tepat Waktu
+892,5/15/2026,Kepulauan Riau,PT Pembangunan Perumahan,Infrastruktur Jembatan,OPC Type I,Big Bag 1 Ton,5018,4808,1211445,Tepat Waktu
+893,9/9/2026,Kepulauan Riau,PT Adhi Karya,Infrastruktur Jalan,OPC Type V,Zak 50 Kg,2425,2313,1229106,Tepat Waktu
+894,6/26/2026,Bengkulu,PT Hutama Karya,Infrastruktur Jembatan,OPC Type V,Zak 50 Kg,1227,1228,1179560,Tepat Waktu
+895,8/4/2026,Sumatera Selatan,PT Hutama Karya,Bendungan & Irigasi,OPC Type I,Zak 50 Kg,5648,6146,1193504,Tepat Waktu
+896,12/10/2025,Sumatera Selatan,PT Adhi Karya,Pelabuhan & Dermaga,OPC Type I,Curah (Bulk),2281,2001,1257530,Terlambat
+897,1/29/2026,Kepulauan Riau,PT Waskita Karya,Infrastruktur Jalan,OPC Type V,Zak 50 Kg,3833,3270,1202926,Tepat Waktu
+898,2/12/2026,Jambi,PT Jaya Konstruksi,Ready-Mix / Precast,OPC Type I,Curah (Bulk),2662,2621,1235398,Tepat Waktu
+899,1/4/2026,Sumatera Selatan,PT Adhi Karya,Bendungan & Irigasi,OPC Type II,Big Bag 1 Ton,5855,6059,1217556,Tepat Waktu
+900,6/28/2026,Sumatera Selatan,PT Hutama Karya,Pelabuhan & Dermaga,PCC,Zak 50 Kg,4898,5058,1281325,Tepat Waktu
+901,6/6/2026,Riau,PT Waskita Karya,Bendungan & Irigasi,PCC,Curah (Bulk),1032,928,1279189,Tepat Waktu
+902,12/14/2025,Bengkulu,PT Waskita Karya,Pelabuhan & Dermaga,OPC Type V,Zak 50 Kg,3528,3440,1150799,Tepat Waktu
+903,11/1/2026,Sumatera Utara,PT Jaya Konstruksi,Ready-Mix / Precast,OPC Type V,Big Bag 1 Ton,3935,4172,1267538,Tepat Waktu
+904,12/11/2025,Sumatera Utara,PT Hutama Karya,Infrastruktur Jembatan,OPC Type I,Zak 50 Kg,5466,5464,1242542,Tepat Waktu
+905,11/7/2026,Kepulauan Riau,PT Brantas Abipraya,Ready-Mix / Precast,PCC,Big Bag 1 Ton,3327,3042,1262993,Terlambat
+906,8/26/2026,Sumatera Barat,PT Jaya Konstruksi,Bendungan & Irigasi,OPC Type II,Curah (Bulk),2484,2669,1173700,Terlambat
+907,10/26/2026,Kepulauan Riau,PT Adhi Karya,Bendungan & Irigasi,PCC,Zak 50 Kg,5577,5727,1266080,Tepat Waktu
+908,9/13/2026,Bengkulu,PT Brantas Abipraya,Infrastruktur Jalan,OPC Type II,Zak 50 Kg,1601,1487,1195341,Tepat Waktu
+909,7/6/2026,Sumatera Utara,PT Waskita Karya,Pelabuhan & Dermaga,OPC Type I,Zak 50 Kg,1898,1873,1238919,Tepat Waktu
+910,10/7/2026,Sumatera Barat,PT Pembangunan Perumahan,Gedung Komersial,OPC Type V,Big Bag 1 Ton,1825,1754,1173695,Tepat Waktu
+911,4/11/2026,Riau,PT Adhi Karya,Bendungan & Irigasi,OPC Type V,Curah (Bulk),1453,1438,1218318,Tepat Waktu
+912,2/4/2026,Sumatera Selatan,PT Wijaya Karya,Pelabuhan & Dermaga,OPC Type I,Zak 50 Kg,1955,2049,1287737,Terlambat
+913,12/25/2025,Bengkulu,PT Nindya Karya,Kawasan Industri,PCC,Curah (Bulk),5799,5317,1286193,Tepat Waktu
+914,6/23/2026,Riau,PT Wijaya Karya,Kawasan Industri,OPC Type V,Big Bag 1 Ton,2613,2405,1169048,Tepat Waktu
+915,6/29/2026,Jambi,PT Waskita Karya,Infrastruktur Jalan,PCC,Zak 50 Kg,1529,1402,1192061,Tepat Waktu
+916,10/19/2026,Riau,PT Nindya Karya,Infrastruktur Jembatan,PCC,Big Bag 1 Ton,4951,4983,1248024,Terlambat
+917,3/7/2026,Sumatera Barat,PT Nindya Karya,Kawasan Industri,OPC Type II,Big Bag 1 Ton,3841,3400,1189350,Tepat Waktu
+918,9/18/2026,Sumatera Selatan,PT Nindya Karya,Kawasan Industri,OPC Type II,Big Bag 1 Ton,1598,1609,1167527,Tepat Waktu
+919,7/4/2026,Bengkulu,PT Pembangunan Perumahan,Infrastruktur Jembatan,PCC,Zak 50 Kg,4382,3856,1231515,Tepat Waktu
+920,4/30/2026,Sumatera Utara,PT Brantas Abipraya,Bendungan & Irigasi,PCC,Big Bag 1 Ton,1414,1217,1201489,Tepat Waktu
+921,8/20/2026,Kepulauan Riau,PT Hutama Karya,Infrastruktur Jembatan,OPC Type V,Curah (Bulk),3164,3455,1168580,Tepat Waktu
+922,4/3/2026,Jambi,PT Pembangunan Perumahan,Kawasan Industri,OPC Type I,Big Bag 1 Ton,5626,4847,1194818,Terlambat
+923,3/23/2026,Sumatera Utara,PT Waskita Karya,Ready-Mix / Precast,PCC,Curah (Bulk),4149,3607,1244303,Tepat Waktu
+924,10/18/2026,Jambi,PT Adhi Karya,Infrastruktur Jalan,OPC Type V,Zak 50 Kg,3129,2905,1279917,Tepat Waktu
+925,3/6/2026,Sumatera Utara,PT Adhi Karya,Infrastruktur Jalan,OPC Type II,Zak 50 Kg,1109,1164,1223600,Tepat Waktu
+926,3/14/2026,Sumatera Barat,PT Nindya Karya,Bendungan & Irigasi,OPC Type V,Zak 50 Kg,5804,5970,1163672,Tepat Waktu
+927,11/23/2026,Sumatera Selatan,PT Nindya Karya,Bendungan & Irigasi,PCC,Curah (Bulk),5466,5171,1170050,Tepat Waktu
+928,5/8/2026,Sumatera Selatan,PT Adhi Karya,Infrastruktur Jalan,OPC Type II,Curah (Bulk),4261,4351,1218368,Tepat Waktu
+929,2/11/2026,Bengkulu,PT Nindya Karya,Pelabuhan & Dermaga,OPC Type II,Zak 50 Kg,4571,4778,1219308,Tepat Waktu
+930,1/1/2026,Kepulauan Riau,PT Wijaya Karya,Bendungan & Irigasi,OPC Type V,Zak 50 Kg,3960,3379,1155342,Tepat Waktu
+931,3/12/2026,Riau,PT Nindya Karya,Ready-Mix / Precast,OPC Type V,Zak 50 Kg,1690,1724,1149624,Tepat Waktu
+932,1/16/2026,Jambi,PT Nindya Karya,Ready-Mix / Precast,OPC Type I,Curah (Bulk),2661,2769,1149093,Terlambat
+933,8/15/2026,Bengkulu,PT Brantas Abipraya,Infrastruktur Jembatan,PCC,Curah (Bulk),3391,3689,1171763,Tepat Waktu
+934,1/18/2026,Sumatera Utara,PT Hutama Karya,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,5871,5216,1235517,Tepat Waktu
+935,2/14/2026,Sumatera Selatan,PT Waskita Karya,Kawasan Industri,OPC Type V,Curah (Bulk),4243,4445,1291523,Tepat Waktu
+936,1/3/2026,Sumatera Barat,PT Adhi Karya,Pelabuhan & Dermaga,OPC Type V,Curah (Bulk),4039,3557,1154177,Terlambat
+937,4/28/2026,Sumatera Barat,PT Nindya Karya,Infrastruktur Jalan,OPC Type II,Curah (Bulk),1126,1212,1142765,Tepat Waktu
+938,5/26/2026,Sumatera Barat,PT Wijaya Karya,Pelabuhan & Dermaga,OPC Type I,Big Bag 1 Ton,3402,3223,1235061,Tepat Waktu
+939,8/11/2026,Kepulauan Riau,PT Waskita Karya,Infrastruktur Jembatan,OPC Type I,Zak 50 Kg,3078,2861,1221277,Tepat Waktu
+940,10/5/2026,Bengkulu,PT Hutama Karya,Pelabuhan & Dermaga,PCC,Zak 50 Kg,3315,3421,1205911,Terlambat
+941,11/5/2026,Sumatera Utara,PT Waskita Karya,Bendungan & Irigasi,PCC,Big Bag 1 Ton,4366,4305,1142652,Tepat Waktu
+942,3/8/2026,Jambi,PT Jaya Konstruksi,Infrastruktur Jalan,OPC Type V,Big Bag 1 Ton,4693,4029,1283722,Terlambat
+943,12/20/2025,Kepulauan Riau,PT Brantas Abipraya,Bendungan & Irigasi,OPC Type V,Curah (Bulk),2116,1969,1179502,Tepat Waktu
+944,1/10/2026,Kepulauan Riau,PT Nindya Karya,Infrastruktur Jalan,OPC Type I,Zak 50 Kg,2610,2287,1263347,Tepat Waktu
+945,4/1/2026,Jambi,PT Waskita Karya,Kawasan Industri,OPC Type V,Big Bag 1 Ton,5850,5809,1253148,Tepat Waktu
+946,12/5/2025,Sumatera Utara,PT Pembangunan Perumahan,Bendungan & Irigasi,PCC,Zak 50 Kg,1258,1305,1208074,Tepat Waktu
+947,11/5/2026,Sumatera Selatan,PT Nindya Karya,Infrastruktur Jembatan,PCC,Curah (Bulk),5302,5710,1292481,Tepat Waktu
+948,7/7/2026,Sumatera Barat,PT Adhi Karya,Bendungan & Irigasi,OPC Type V,Curah (Bulk),2833,2621,1139416,Tepat Waktu
+949,3/5/2026,Sumatera Selatan,PT Hutama Karya,Pelabuhan & Dermaga,OPC Type V,Zak 50 Kg,4957,4959,1204973,Tepat Waktu
+950,9/18/2026,Kepulauan Riau,PT Hutama Karya,Infrastruktur Jalan,PCC,Big Bag 1 Ton,2748,2676,1139209,Tepat Waktu
+951,6/29/2026,Sumatera Barat,PT Adhi Karya,Infrastruktur Jembatan,OPC Type II,Curah (Bulk),1386,1390,1191189,Tepat Waktu
+952,5/22/2026,Sumatera Selatan,PT Adhi Karya,Infrastruktur Jembatan,PCC,Big Bag 1 Ton,3061,3009,1219438,Tepat Waktu
+953,11/3/2026,Sumatera Selatan,PT Waskita Karya,Pelabuhan & Dermaga,PCC,Curah (Bulk),1354,1464,1196495,Terlambat
+954,7/12/2026,Bengkulu,PT Jaya Konstruksi,Kawasan Industri,OPC Type V,Curah (Bulk),1183,1261,1257885,Tepat Waktu
+955,5/3/2026,Sumatera Utara,PT Wijaya Karya,Bendungan & Irigasi,OPC Type I,Big Bag 1 Ton,2756,2434,1205159,Tepat Waktu
+956,12/13/2025,Bengkulu,PT Pembangunan Perumahan,Ready-Mix / Precast,OPC Type II,Zak 50 Kg,2437,2362,1240078,Terlambat
+957,9/23/2026,Kepulauan Riau,PT Adhi Karya,Infrastruktur Jalan,OPC Type V,Big Bag 1 Ton,2133,2015,1229607,Tepat Waktu
+958,3/2/2026,Sumatera Barat,PT Jaya Konstruksi,Infrastruktur Jalan,OPC Type II,Curah (Bulk),3609,3480,1211567,Tepat Waktu
+959,12/25/2025,Kepulauan Riau,PT Pembangunan Perumahan,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,5985,6159,1154472,Tepat Waktu
+960,1/25/2026,Bengkulu,PT Jaya Konstruksi,Infrastruktur Jembatan,PCC,Zak 50 Kg,5888,6443,1255440,Tepat Waktu
+961,3/4/2026,Sumatera Selatan,PT Adhi Karya,Infrastruktur Jalan,OPC Type II,Zak 50 Kg,4310,4415,1248985,Terlambat
+962,2/14/2026,Bengkulu,PT Brantas Abipraya,Gedung Komersial,OPC Type I,Curah (Bulk),5149,5510,1298206,Tepat Waktu
+963,8/2/2026,Sumatera Barat,PT Pembangunan Perumahan,Infrastruktur Jalan,PCC,Zak 50 Kg,3735,3724,1269425,Tepat Waktu
+964,8/17/2026,Sumatera Barat,PT Waskita Karya,Ready-Mix / Precast,OPC Type II,Curah (Bulk),5700,4896,1163968,Tepat Waktu
+965,4/17/2026,Jambi,PT Waskita Karya,Gedung Komersial,OPC Type II,Curah (Bulk),2533,2752,1263531,Tepat Waktu
+966,12/6/2025,Bengkulu,PT Waskita Karya,Kawasan Industri,PCC,Big Bag 1 Ton,2808,3087,1133193,Tepat Waktu
+967,7/5/2026,Sumatera Utara,PT Jaya Konstruksi,Bendungan & Irigasi,OPC Type I,Big Bag 1 Ton,3444,3748,1204850,Tepat Waktu
+968,7/5/2026,Kepulauan Riau,PT Pembangunan Perumahan,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,4287,4579,1213606,Tepat Waktu
+969,11/5/2026,Kepulauan Riau,PT Nindya Karya,Ready-Mix / Precast,OPC Type II,Curah (Bulk),5491,5294,1255328,Terlambat
+970,11/8/2026,Jambi,PT Brantas Abipraya,Bendungan & Irigasi,OPC Type II,Zak 50 Kg,5418,4839,1167054,Tepat Waktu
+971,10/9/2026,Sumatera Selatan,PT Nindya Karya,Infrastruktur Jalan,PCC,Curah (Bulk),2967,2999,1130965,Tepat Waktu
+972,9/23/2026,Jambi,PT Brantas Abipraya,Kawasan Industri,OPC Type II,Big Bag 1 Ton,3980,3693,1288926,Tepat Waktu
+973,1/21/2026,Sumatera Barat,PT Pembangunan Perumahan,Pelabuhan & Dermaga,OPC Type V,Curah (Bulk),4530,4365,1174897,Terlambat
+974,3/10/2026,Sumatera Barat,PT Brantas Abipraya,Gedung Komersial,OPC Type V,Zak 50 Kg,3721,3813,1249809,Terlambat
+975,6/16/2026,Kepulauan Riau,PT Waskita Karya,Kawasan Industri,OPC Type I,Curah (Bulk),4707,4771,1234299,Terlambat
+976,5/28/2026,Sumatera Barat,PT Waskita Karya,Kawasan Industri,OPC Type I,Zak 50 Kg,5790,5460,1294336,Tepat Waktu
+977,8/2/2026,Sumatera Barat,PT Brantas Abipraya,Infrastruktur Jalan,OPC Type II,Big Bag 1 Ton,5877,6284,1222518,Tepat Waktu
+978,12/29/2025,Sumatera Selatan,PT Wijaya Karya,Kawasan Industri,PCC,Curah (Bulk),3538,3396,1234896,Tepat Waktu
+979,1/29/2026,Sumatera Selatan,PT Hutama Karya,Pelabuhan & Dermaga,OPC Type II,Zak 50 Kg,2991,2875,1220634,Terlambat
+980,5/28/2026,Sumatera Selatan,PT Waskita Karya,Infrastruktur Jalan,OPC Type II,Curah (Bulk),5354,5346,1156846,Tepat Waktu
+981,5/14/2026,Kepulauan Riau,PT Waskita Karya,Infrastruktur Jembatan,PCC,Zak 50 Kg,3262,2954,1298302,Tepat Waktu
+982,2/9/2026,Bengkulu,PT Jaya Konstruksi,Kawasan Industri,OPC Type II,Big Bag 1 Ton,3534,3820,1209278,Tepat Waktu
+983,9/27/2026,Sumatera Barat,PT Adhi Karya,Ready-Mix / Precast,PCC,Zak 50 Kg,4701,4515,1259342,Tepat Waktu
+984,8/11/2026,Bengkulu,PT Pembangunan Perumahan,Gedung Komersial,OPC Type II,Big Bag 1 Ton,3028,3284,1288260,Tepat Waktu
+985,1/9/2026,Riau,PT Jaya Konstruksi,Infrastruktur Jembatan,PCC,Zak 50 Kg,2797,2507,1184060,Terlambat
+986,1/24/2026,Kepulauan Riau,PT Brantas Abipraya,Infrastruktur Jembatan,PCC,Big Bag 1 Ton,3629,3179,1258026,Tepat Waktu
+987,5/8/2026,Sumatera Barat,PT Adhi Karya,Gedung Komersial,OPC Type I,Zak 50 Kg,1618,1769,1235021,Terlambat
+988,5/13/2026,Jambi,PT Brantas Abipraya,Bendungan & Irigasi,OPC Type I,Zak 50 Kg,1486,1415,1206148,Tepat Waktu
+989,3/5/2026,Kepulauan Riau,PT Wijaya Karya,Ready-Mix / Precast,PCC,Big Bag 1 Ton,1887,1907,1185165,Tepat Waktu
+990,8/16/2026,Sumatera Selatan,PT Brantas Abipraya,Pelabuhan & Dermaga,OPC Type V,Zak 50 Kg,2531,2237,1167314,Terlambat
+991,3/4/2026,Sumatera Selatan,PT Hutama Karya,Infrastruktur Jalan,OPC Type V,Curah (Bulk),1653,1550,1206385,Tepat Waktu
+992,1/7/2026,Sumatera Utara,PT Pembangunan Perumahan,Infrastruktur Jembatan,OPC Type II,Big Bag 1 Ton,4610,4810,1259025,Terlambat
+993,2/6/2026,Riau,PT Adhi Karya,Gedung Komersial,OPC Type I,Zak 50 Kg,4611,4073,1216152,Tepat Waktu
+994,9/15/2026,Sumatera Utara,PT Hutama Karya,Pelabuhan & Dermaga,OPC Type I,Curah (Bulk),1934,1801,1285180,Terlambat
+995,5/22/2026,Riau,PT Adhi Karya,Gedung Komersial,OPC Type V,Big Bag 1 Ton,1391,1416,1169195,Tepat Waktu
+996,1/26/2026,Bengkulu,PT Wijaya Karya,Kawasan Industri,OPC Type II,Big Bag 1 Ton,3226,3015,1183931,Tepat Waktu
+997,11/8/2026,Jambi,PT Wijaya Karya,Infrastruktur Jalan,OPC Type II,Big Bag 1 Ton,5441,5440,1199651,Terlambat
+998,9/17/2026,Riau,PT Hutama Karya,Bendungan & Irigasi,OPC Type V,Big Bag 1 Ton,3554,3130,1217001,Tepat Waktu
+999,12/6/2025,Sumatera Selatan,PT Adhi Karya,Infrastruktur Jembatan,OPC Type I,Big Bag 1 Ton,5823,5543,1181880,Tepat Waktu
+1000,6/25/2026,Sumatera Barat,PT Nindya Karya,Pelabuhan & Dermaga,OPC Type V,Big Bag 1 Ton,3110,2986,1268315,Terlambat

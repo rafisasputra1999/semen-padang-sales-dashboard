@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sales Performance & Distribution Excellence – PT Semen Padang</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f1ee;--card:#fff;--ink:#23272b;--mute:#6b7176;--line:#e2dfdb;--red:#c8102e;--slate:#4a5258;--ok:#1b7f4b;--warn:#b7791f;--bad:#c8102e;--head:#c8102e;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171a1d;--card:#22272b;--ink:#eceae7;--mute:#9aa1a7;--line:#343b40;--red:#ef3b55;--slate:#8a949b;--ok:#4cc38a;--warn:#e0a84a;--bad:#ff6b80;--head:#9d1226}}
+:root[data-theme="dark"]{--bg:#171a1d;--card:#22272b;--ink:#eceae7;--mute:#9aa1a7;--line:#343b40;--red:#ef3b55;--slate:#8a949b;--ok:#4cc38a;--warn:#e0a84a;--bad:#ff6b80;--head:#9d1226}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 "Plus Jakarta Sans","Segoe UI",system-ui,sans-serif}
+header{background:var(--head);color:#fff;padding:18px 24px}
+header h1{margin:0;font-size:20px;font-weight:800}header p{margin:2px 0 0;opacity:.85;font-size:12.5px}
+main{max-width:1200px;margin:0 auto;padding:16px 20px 32px}
+.filters{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin-bottom:14px}
+.fg{display:flex;flex-direction:column;gap:6px}.fg b,.fg label{font-size:12px;color:var(--mute);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:4px;padding:4px 9px;font:inherit;font-size:12.5px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.chip:focus-visible,select:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+select{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink);max-width:190px}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.kpi .l{font-size:12.5px;color:var(--mute)}.kpi .v{font-size:25px;font-weight:800;margin-top:2px}.kpi .s{font-size:12px;color:var(--mute)}
+.kpi.main{border-top:3px solid var(--red)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+h2{font-size:14px;margin:0 0 10px;font-weight:700}h3{font-size:12px;color:var(--mute);margin:12px 0 6px;font-weight:600}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--mute);margin-bottom:4px}.legend i{display:inline-block;width:10px;height:10px;margin-right:5px;border-radius:2px}
+svg{width:100%;height:auto;display:block}svg text{fill:var(--mute);font-size:11px;font-family:inherit}
+.hb{display:grid;grid-template-columns:130px 1fr 92px;gap:8px;align-items:center;margin-bottom:6px;font-size:12.5px}
+.hb .t{background:var(--line);height:14px;border-radius:3px;overflow:hidden}.hb .t i{display:block;height:100%;background:var(--red);border-radius:3px}
+.hb span:last-child{text-align:right;color:var(--mute);font-size:12px}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 6px;text-align:right;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}th{color:var(--mute);font-weight:600;font-size:12px;vertical-align:bottom}
+.hm td,.hm th{text-align:center;min-width:72px}.hm td:first-child,.hm th:first-child{text-align:left;min-width:120px}
+.b{padding:2px 8px;border-radius:10px;font-size:12px;font-weight:600;border:1px solid currentColor;white-space:nowrap}
+.low{color:var(--ok)}.mid{color:var(--warn)}.high{color:var(--bad)}
+.ins{border-left:4px solid var(--red)}.ins ul{margin:6px 0 0;padding-left:18px}.ins li{margin-bottom:4px}
+.note,footer{color:var(--mute);font-size:12px;margin-top:8px}
+@media (max-width:900px){.kpis{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.hb{grid-template-columns:100px 1fr 80px}}
+</style>
+</head>
+<body>
+<header><h1>Sales Performance &amp; Distribution Excellence – PT Semen Padang</h1><p>Dashboard Corsales Analyst &amp; Excellence · penjualan proyek B2B, Des 2025 – Nov 2026 · <span id="cnt"></span></p></header>
+<main>
+<section class="filters" aria-label="Filter">
+<div class="fg"><b>Wilayah pemasaran</b><div class="chips" id="fReg"></div></div>
+<div class="fg"><label for="sM">Periode</label><select id="sM"></select></div>
+<div class="fg"><label for="sS">Segmen proyek</label><select id="sS"></select></div>
+<div class="fg"><label for="sC">Klien korporat</label><select id="sC"></select></div>
+<div class="fg"><label for="sP">Jenis produk</label><select id="sP"></select></div>
+<div class="fg"><label for="sK">Kemasan</label><select id="sK"></select></div>
+</section>
+<section class="kpis" id="kpis"></section>
+<section class="grid">
+<div class="card"><h2>Target vs realisasi per wilayah (ribu ton)</h2><div class="legend"><span><i style="background:var(--red)"></i>Target</span><span><i style="background:var(--slate)"></i>Realisasi</span></div><div id="cBar"></div></div>
+<div class="card"><h2>Tren volume bulanan (ribu ton)</h2><div class="legend"><span><i style="background:var(--red)"></i>Target</span><span><i style="background:var(--slate)"></i>Realisasi</span></div><div id="cLine"></div></div>
+</section>
+<section class="grid">
+<div class="card"><h2>Realisasi per segmen proyek</h2><div id="hSeg"></div><p class="note">Angka kanan: realisasi (ribu ton) dan attainment.</p></div>
+<div class="card"><h2>Bauran produk &amp; kemasan</h2><h3>Jenis produk</h3><div id="hProd"></div><h3>Kemasan</h3><div id="hPack"></div></div>
+</section>
+<section class="card" style="margin-bottom:12px"><h2>Attainment wilayah × segmen proyek</h2><div class="tw"><table class="hm" id="hm"></table></div><p class="note">Hijau: di atas 100% target. Merah: di bawah 95%. Sel kosong: tidak ada transaksi pada filter ini.</p></section>
+<section class="card" style="margin-bottom:12px"><h2>Peringkat klien korporat</h2><div class="tw"><table id="tbl"></table></div><p class="note">Ketepatan pengiriman: hijau ≥ 80%, kuning 75–80%, merah &lt; 75%. Attainment: hijau ≥ 98%, kuning 95–98%, merah &lt; 95%.</p></section>
+<section class="card ins"><h2>Insight &amp; rekomendasi</h2><ul id="ins"></ul></section>
+<footer>Sumber: MOCK_DATA.csv (data simulasi, bukan data resmi PT Semen Padang). Revenue = realisasi volume × harga per ton.</footer>
+</main>
+<script>
+const D=__DATA__;
+const R=D.rows,nf=n=>Math.round(n).toLocaleString('id-ID'),f1=n=>n.toFixed(1).replace('.',','),pc=x=>f1(x*100)+'%',$=id=>document.getElementById(id);
+const S={reg:new Set(D.reg.map((_,i)=>i)),m:-1,seg:-1,cli:-1,prod:-1,pack:-1};
+const sel=[['sM','m',D.mon,'Semua periode'],['sS','seg',D.seg,'Semua segmen'],['sC','cli',D.cli,'Semua klien'],['sP','prod',D.prod,'Semua produk'],['sK','pack',D.pack,'Semua kemasan']];
+sel.forEach(([id,k,arr,all])=>{const e=$(id);e.innerHTML=`<option value="-1">${all}</option>`+arr.map((a,i)=>`<option value="${i}">${a}</option>`).join('');e.onchange=()=>{S[k]=+e.value;draw()}});
+function chips(){const el=$('fReg');el.innerHTML='';D.reg.forEach((n,i)=>{const b=document.createElement('button');b.className='chip';b.textContent=n;b.setAttribute('aria-pressed',S.reg.has(i));
+b.onclick=()=>{S.reg.has(i)?(S.reg.size>1&&S.reg.delete(i)):S.reg.add(i);draw()};el.appendChild(b)})}
+const ok=r=>S.reg.has(r[1])&&(S.m<0||r[0]==S.m)&&(S.seg<0||r[3]==S.seg)&&(S.cli<0||r[2]==S.cli)&&(S.prod<0||r[4]==S.prod)&&(S.pack<0||r[5]==S.pack);
+function agg(rows,ix,n){const a=Array.from({length:n},()=>({t:0,r:0,v:0,l:0,c:0}));rows.forEach(r=>{const o=a[r[ix]];o.t+=r[6];o.r+=r[7];o.v+=r[7]*r[8];o.l+=r[9];o.c++});return a}
+const tot=rows=>rows.reduce((o,r)=>(o.t+=r[6],o.r+=r[7],o.v+=r[7]*r[8],o.l+=r[9],o.c++,o),{t:0,r:0,v:0,l:0,c:0});
+const k=(l,v,s,m)=>`<div class="card kpi ${m?'main':''}"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`;
+const cls=(v,hi,lo)=>v>=hi?'low':v>=lo?'mid':'high';
+function axes(W,H,pl,pt,pb,max){let s='';for(let i=0;i<=4;i++){const y=pt+(H-pt-pb)*(1-i/4);s+=`<line x1="${pl}" x2="${W}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="${pl-6}" y="${y+4}" text-anchor="end">${nf(max*i/4/1000)}</text>`}return s}
+function bars(a){const W=560,H=260,pl=40,pb=40,pt=10,items=a.map((o,i)=>({n:D.reg[i],...o})).filter(o=>S.reg.has(D.reg.indexOf(o.n))).sort((x,y)=>y.r-x.r),max=Math.max(...items.map(o=>Math.max(o.t,o.r)),1)*1.1,gw=(W-pl)/items.length,bw=Math.min(22,gw/2.4);
+let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Target vs realisasi per wilayah">`+axes(W,H,pl,pt,pb,max);
+items.forEach((o,i)=>{const x=pl+gw*i+gw/2;[[o.t,'var(--red)',-bw],[o.r,'var(--slate)',0]].forEach(([v,c,d])=>{const h=(H-pt-pb)*v/max;s+=`<rect x="${x+d}" y="${H-pb-h}" width="${bw}" height="${h}" fill="${c}" rx="2"><title>${o.n}: ${nf(v)} ton</title></rect>`});
+const w=o.n.split(' ');s+=`<text x="${x}" y="${H-pb+14}" text-anchor="middle">${w[0]}</text>`+(w[1]?`<text x="${x}" y="${H-pb+26}" text-anchor="middle">${w.slice(1).join(' ')}</text>`:'')});
+$('cBar').innerHTML=s+'</svg>'}
+function line(rows){const a=agg(rows.map(r=>[0,r[0],0,0,0,0,r[6],r[7],r[8],r[9]]),1,12),W=560,H=260,pl=40,pb=26,pt=10,max=Math.max(...a.map(o=>Math.max(o.t,o.r)),1)*1.1,sx=m=>pl+(W-pl-12)*m/11,sy=v=>pt+(H-pt-pb)*(1-v/max);
+let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Tren bulanan">`+axes(W,H,pl,pt,pb,max);
+D.mon.forEach((n,m)=>{if(m%1==0)s+=`<text x="${sx(m)}" y="${H-8}" text-anchor="middle">${n.slice(0,3)}</text>`});
+[['t','var(--red)','Target'],['r','var(--slate)','Realisasi']].forEach(([key,c,nm])=>{s+=`<polyline fill="none" stroke="${c}" stroke-width="2.5" points="${a.map((o,m)=>sx(m)+','+sy(o[key])).join(' ')}"/>`;a.forEach((o,m)=>s+=`<circle cx="${sx(m)}" cy="${sy(o[key])}" r="3" fill="${c}"><title>${nm} ${D.mon[m]}: ${nf(o[key])} ton</title></circle>`)});
+$('cLine').innerHTML=s+'</svg>'}
+function hb(id,a,names){const rows=a.map((o,i)=>({n:names[i],...o})).filter(o=>o.n&&o.n!==undefined&&(o.r>0||o.t>0)).sort((x,y)=>y.r-x.r),max=Math.max(...rows.map(o=>o.r),1);
+$(id).innerHTML=rows.map(o=>`<div class="hb"><span>${o.n}</span><div class="t"><i style="width:${o.r/max*100}%"></i></div><span>${nf(o.r/1000)}k · ${pc(o.r/o.t)}</span></div>`).join('')||'<p class="note">Tidak ada data.</p>'}
+function draw(){chips();$('cnt').textContent=''
+const rows=R.filter(ok),T=tot(rows);$('cnt').textContent=nf(T.c)+' transaksi';
+if(!T.c){$('kpis').innerHTML='<div class="card" style="grid-column:1/-1">Tidak ada transaksi untuk kombinasi filter ini. Longgarkan salah satu filter.</div>';['cBar','cLine','hSeg','hProd','hPack','ins'].forEach(i=>$(i).innerHTML='');$('hm').innerHTML='';$('tbl').innerHTML='';return}
+const att=T.r/T.t,otd=1-T.l/T.c;
+$('kpis').innerHTML=k('Realisasi volume',nf(T.r/1000)+' rb ton','Target '+nf(T.t/1000)+' rb ton',1)
++k('Pencapaian target',pc(att),(T.r>=T.t?'Surplus ':'Selisih ')+nf(Math.abs(T.r-T.t)/1000)+' rb ton')
++k('Estimasi revenue','Rp '+f1(T.v/1e12)+' T','Rata-rata Rp '+nf(T.v/T.r/1000)+' rb/ton')
++k('Ketepatan pengiriman',pc(otd),nf(T.l)+' pengiriman terlambat')
++k('Rata-rata volume per transaksi',nf(T.r/T.c)+' ton','dari '+nf(T.c)+' transaksi');
+const aReg=agg(rows,1,D.reg.length),aSeg=agg(rows,3,D.seg.length),aCli=agg(rows,2,D.cli.length),aMon=rows;
+bars(aReg);line(rows);
+hb('hSeg',aSeg,D.seg);hb('hProd',agg(rows,4,D.prod.length),D.prod);hb('hPack',agg(rows,5,D.pack.length),D.pack);
+// heatmap
+const regs=[...S.reg].sort((a,b)=>a-b),cell={};rows.forEach(r=>{const key=r[1]+'_'+r[3];(cell[key]=cell[key]||{t:0,r:0}).t+=r[6];cell[key].r+=r[7]});
+$('hm').innerHTML='<tr><th>Wilayah</th>'+D.seg.map(s=>`<th>${s}</th>`).join('')+'<th>Total</th></tr>'+regs.map(g=>{const tr=aReg[g];return `<tr><td>${D.reg[g]}</td>`+D.seg.map((_,j)=>{const c=cell[g+'_'+j];if(!c)return '<td>–</td>';const v=c.r/c.t,col=v>=1?'var(--ok)':v<.95?'var(--bad)':'var(--warn)',p=Math.min(60,Math.abs(v-.975)*500+12);return `<td style="background:color-mix(in srgb,${col} ${p}%,transparent)" title="${nf(c.r)} ton">${f1(v*100)}%</td>`}).join('')+`<td><b>${tr.t?f1(tr.r/tr.t*100)+'%':'–'}</b></td></tr>`}).join('');
+// client table
+const cr=aCli.map((o,i)=>({n:D.cli[i],...o})).filter(o=>o.n&&o.n!==undefined&&o.c>0).sort((x,y)=>y.r-x.r);
+$('tbl').innerHTML='<tr><th>Klien korporat</th><th>Transaksi</th><th>Realisasi (rb ton)</th><th>Revenue (Rp M)</th><th>Attainment</th><th>Tepat waktu</th></tr>'+cr.map(o=>{const a=o.r/o.t,p=1-o.l/o.c;return `<tr><td>${o.n}</td><td>${nf(o.c)}</td><td>${nf(o.r/1000)}</td><td>${nf(o.v/1e9)}</td><td><span class="b ${cls(a,.98,.95)}">${pc(a)}</span></td><td><span class="b ${cls(p,.8,.75)}">${pc(p)}</span></td></tr>`}).join('');
+// insights
+const rg=regs.map(g=>({n:D.reg[g],...aReg[g]})).filter(o=>o.t>0).sort((x,y)=>x.r/x.t-y.r/y.t),sg=aSeg.map((o,i)=>({n:D.seg[i],...o})).filter(o=>o.t>0).sort((x,y)=>(x.r-x.t)-(y.r-y.t)),
+cl=cr.slice().sort((x,y)=>y.l/y.c-x.l/x.c),mm=D.mon.map((n,m)=>({n,...agg(rows.map(r=>[0,r[0],0,0,0,0,r[6],r[7],r[8],r[9]]),1,12)[m]})).filter(o=>o.t>0).sort((x,y)=>x.r/x.t-y.r/y.t);
+const L=[];
+if(rg.length>1)L.push(`Wilayah dengan attainment terendah: <b>${rg[0].n}</b> (${pc(rg[0].r/rg[0].t)}). Tertinggi: <b>${rg[rg.length-1].n}</b> (${pc(rg[rg.length-1].r/rg[rg.length-1].t)}). Review realistis-tidaknya target dan kesiapan stok di wilayah terendah.`);
+if(sg.length>1)L.push(`Segmen dengan kekurangan volume terbesar: <b>${sg[0].n}</b> (${nf(Math.abs(sg[0].r-sg[0].t))} ton ${sg[0].r<sg[0].t?'di bawah':'di atas'} target). Fokuskan tim key account pada segmen ini.`);
+if(cl.length>1)L.push(`Klien dengan pengiriman terlambat tertinggi: <b>${cl[0].n}</b> (${pc(cl[0].l/cl[0].c)} terlambat). Evaluasi jadwal armada dan buat SLA pengiriman bersama klien.`);
+if(mm.length>1)L.push(`Bulan terlemah: <b>${mm[0].n}</b> (${pc(mm[0].r/mm[0].t)}). Terkuat: <b>${mm[mm.length-1].n}</b> (${pc(mm[mm.length-1].r/mm[mm.length-1].t)}). Cek pola musiman dan hambatan pengiriman pada bulan terlemah.`);
+$('ins').innerHTML=L.map(x=>`<li>${x}</li>`).join('')||'<li>Pilih lebih dari satu kategori untuk melihat perbandingan.</li>'}
+draw();
+</script>
+</body>
+</html>
