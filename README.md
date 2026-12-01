@@ -2,7 +2,7 @@
 
 Dashboard interaktif untuk posisi **Corsales Analyst & Excellence**: memantau pencapaian target volume, kinerja per wilayah, segmen proyek, klien korporat, dan ketepatan pengiriman semen.
 
-**Demo langsung:** https://USERNAME.github.io/semen-padang-sales-dashboard/
+**Demo langsung:** https://semen-padang-sales-dashboard.vercel.app/
 
 > Data yang dipakai adalah **data simulasi** (`data/MOCK_DATA.csv`), bukan data resmi PT Semen Padang. Proyek ini dibuat sebagai studi kasus portofolio.
 
@@ -70,4 +70,4 @@ HTML, CSS, JavaScript murni (grafik SVG), Python 3 (build). Tanpa library ekster
 - Uji signifikansi pada selisih attainment antarwilayah
 
 ## Penulis
-Rafi Sasputra · [Portofolio](https://rafisasputra1999.github.io) · [LinkedIn](https://linkedin.com/in/rafisasputra)
+Rafi Sasputra · [Portofolio]((https://rafisasputra-portfolio.vercel.app/)) · [LinkedIn](https://www.linkedin.com/in/rafi-sasputra-a448b8322/)
